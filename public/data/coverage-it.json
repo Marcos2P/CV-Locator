@@ -1,56 +1,56 @@
 {
-  "updatedAt": "2026-11-28T06:17:39.493Z",
+  "updatedAt": "2026-11-29T06:16:13.880Z",
   "searches": {
     "frontend-react": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=&location=Zürich&sort-by=date",
-          "offersReviewed": 60,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Software%20Engineer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Keywords buscadas (Frontend/React/Web/Software Engineer/QA/Tester/Test Automation/Junior/IT Support/Praktikum) en Zürich y Winterthur, 1-2 páginas; no se cubrieron todas las keywords ni páginas 3-5 ni todas las localidades. Fechas relativas: solo se añadieron ofertas con fecha de hace ≤5 días."
+          "note": "Keywords principales en Zürich/Winterthur, página 1"
         },
         "linkedin.com/jobs": {
           "status": "blocked",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirección a ch.linkedin.com y HTTP 429 Too Many Requests; no se insiste."
+          "note": "HTTP 429 en ch.linkedin.com"
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 20,
+          "offersReviewed": 16,
           "offersAdded": 0,
-          "note": "Listados leídos (Frontend y QA Zürich) pero sin fecha de publicación (ni en la ficha), por lo que no se añadieron."
+          "note": "Sin fechas en la web: no se pueden verificar"
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zürich/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página devolvió resultados no relacionados con el término (ofertas genéricas); sin ofertas IT aprovechables. Revisión parcial vía empresa Experis."
+          "note": "Devuelve resultados genéricos no filtrados (106.942), inservible"
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "url": "https://wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro de país solo ofrecía EE. UU.; sin ofertas de Suiza visibles."
+          "note": "Solo devuelve ofertas de EE.UU., filtro no funciona"
         },
         "join.com": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 10,
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Búsqueda WebSearch de empresas (decentriq, optiml, paretolabs, benetics, transcality); páginas de empresa abiertas sin fechas ni ofertas IT adecuadas (Frontend Intern de Pareto sin fecha)."
+          "note": "Revisadas empresas paretolabs y benetics; sin fechas visibles"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
-          "status": "ok",
-          "url": "https://jobs.lever.co/anybotics",
-          "offersReviewed": 8,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch en lever/greenhouse/ashby: DeepJudge, ANYbotics, Jua, Comparis (Personio); sin fecha de publicación fiable, no se añadieron."
+          "note": "No revisado en esta sesión por límite de tiempo"
         }
       },
       "companies": {
@@ -59,63 +59,63 @@
           "url": "https://www.art-of-work.ch/bewerber/offene-stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 307 sin seguir redirección."
+          "note": "HTTP 307 sin seguir"
         },
         "Rockstar Recruiting AG": {
-          "status": "error",
+          "status": "ok",
           "url": "https://rockstar.jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página no listaba ofertas (solo navegación). En swissdevjobs aparecen sus ofertas Frontend Banking/Java Fullstack sin fecha."
+          "note": "Web sin listado; ofertas vistas en swissdevjobs sin fecha"
         },
         "Experis (ManpowerGroup)": {
-          "status": "ok",
-          "url": "https://jobscout24.ch/de/company/experis-ag/61186/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página 1 de 101; sin ofertas IT de web en zona con fecha clara (Senior Full-Stack Angular 'Letzte Woche', sin fecha exacta)."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Digitec Galaxus AG": {
           "status": "error",
           "url": "https://www.galaxus.ch/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 503. Vía jobs.ch aparece Teamleader Software Engineering Last Mile (11-27)."
+          "note": "HTTP 503; revisadas sus ofertas vía jobs.ch"
         },
         "Pareto Labs": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "3 ofertas (AI Engineer, AI PM, Frontend Developer Intern) sin fecha de publicación."
+          "note": "Frontend Developer Intern sin fecha, no añadida"
         },
         "Andeo AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "ELCA Informatique SA": {
           "status": "error",
-          "url": "https://elca-careers.com/",
+          "url": "https://careers.elca.ch",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "careers.elca.ch redirige a elca-careers.com, que enlaza a un portal Oracle (iaaras.fa.ocs.oraclecloud.com) no abierto."
+          "note": "Redirige a elca-careers.com, no revisado; ofertas vía jobs.ch"
         },
         "Prime21": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Impact Recruitment": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         }
       }
     },
@@ -123,215 +123,215 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=&location=Zürich&sort-by=date",
-          "offersReviewed": 60,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Software%20Engineer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Keywords buscadas (Frontend/React/Web/Software Engineer/QA/Tester/Test Automation/Junior/IT Support/Praktikum) en Zürich y Winterthur, 1-2 páginas; no se cubrieron todas las keywords ni páginas 3-5 ni todas las localidades. Fechas relativas: solo se añadieron ofertas con fecha de hace ≤5 días."
+          "note": "Keywords principales en Zürich/Winterthur, página 1"
         },
         "linkedin.com/jobs": {
           "status": "blocked",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirección a ch.linkedin.com y HTTP 429 Too Many Requests; no se insiste."
+          "note": "HTTP 429 en ch.linkedin.com"
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 20,
+          "offersReviewed": 16,
           "offersAdded": 0,
-          "note": "Listados leídos (Frontend y QA Zürich) pero sin fecha de publicación (ni en la ficha), por lo que no se añadieron."
+          "note": "Sin fechas en la web: no se pueden verificar"
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zürich/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página devolvió resultados no relacionados con el término (ofertas genéricas); sin ofertas IT aprovechables. Revisión parcial vía empresa Experis."
+          "note": "Devuelve resultados genéricos no filtrados (106.942), inservible"
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "url": "https://wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro de país solo ofrecía EE. UU.; sin ofertas de Suiza visibles."
+          "note": "Solo devuelve ofertas de EE.UU., filtro no funciona"
         },
         "join.com": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 10,
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Búsqueda WebSearch de empresas (decentriq, optiml, paretolabs, benetics, transcality); páginas de empresa abiertas sin fechas ni ofertas IT adecuadas (Frontend Intern de Pareto sin fecha)."
+          "note": "Revisadas empresas paretolabs y benetics; sin fechas visibles"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
-          "status": "ok",
-          "url": "https://jobs.lever.co/anybotics",
-          "offersReviewed": 8,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch en lever/greenhouse/ashby: DeepJudge, ANYbotics, Jua, Comparis (Personio); sin fecha de publicación fiable, no se añadieron."
+          "note": "No revisado en esta sesión por límite de tiempo"
         }
       },
       "companies": {
         "Liip": {
           "status": "error",
-          "url": "https://jobs.liip.ch/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo se vio una Lehrstelle (aprendizaje EFZ), sin fecha."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Unic": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Merkle Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Zühlke": {
           "status": "error",
-          "url": "https://www.zuehlke.com/en/careers/jobs",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 404. Vía jobs.ch: Test Manager IoT/Actuators (Schlieren) no añadidos."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "AdNovum": {
           "status": "error",
-          "url": "https://www.adnovum.com/careers",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página sin listado; careers.adnovum.com/search/ no abierta."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Netcetera": {
           "status": "error",
-          "url": "https://www.netcetera.com/careers.html",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin listado; /careers/open-positions.html dio 404."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Ergon Informatik": {
           "status": "error",
-          "url": "https://www.ergon.ch/en/career/jobs",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 404. En swissdevjobs: Senior Fullstack Software Engineer sin fecha."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Swisscom": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "SBB": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "On": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Beekeeper": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Scandit": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Smallpdf": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Yokoy": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Sherpany": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "SMG Swiss Marketplace Group": {
           "status": "error",
-          "url": "https://careers.smg.ch",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Dominio no resuelto (fuera de la red permitida)."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Ringier": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "TX Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Migros-Genossenschafts-Bund (IT)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Zurich Insurance": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Swiss Re": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "UBS": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada a fondo en esta ejecución: límite de alcance; no se abrió su página de empleo."
+          "note": "No revisado en esta sesión por límite de tiempo"
         },
         "Benetics AI": {
           "status": "ok",
           "url": "https://join.com/companies/benetics",
           "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "3 ofertas (ventas/marketing/operaciones), ninguna IT."
+          "note": "Solo ventas/operaciones"
         }
       }
     },
@@ -339,52 +339,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=&location=Zürich&sort-by=date",
-          "offersReviewed": 60,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Software%20Engineer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Keywords buscadas (Frontend/React/Web/Software Engineer/QA/Tester/Test Automation/Junior/IT Support/Praktikum) en Zürich y Winterthur, 1-2 páginas; no se cubrieron todas las keywords ni páginas 3-5 ni todas las localidades. Fechas relativas: solo se añadieron ofertas con fecha de hace ≤5 días."
+          "note": "Keywords principales en Zürich/Winterthur, página 1"
         },
         "linkedin.com/jobs": {
           "status": "blocked",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirección a ch.linkedin.com y HTTP 429 Too Many Requests; no se insiste."
+          "note": "HTTP 429 en ch.linkedin.com"
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 20,
+          "offersReviewed": 16,
           "offersAdded": 0,
-          "note": "Listados leídos (Frontend y QA Zürich) pero sin fecha de publicación (ni en la ficha), por lo que no se añadieron."
+          "note": "Sin fechas en la web: no se pueden verificar"
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zürich/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página devolvió resultados no relacionados con el término (ofertas genéricas); sin ofertas IT aprovechables. Revisión parcial vía empresa Experis."
+          "note": "Devuelve resultados genéricos no filtrados (106.942), inservible"
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "url": "https://wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro de país solo ofrecía EE. UU.; sin ofertas de Suiza visibles."
+          "note": "Solo devuelve ofertas de EE.UU., filtro no funciona"
         },
         "join.com": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 10,
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Búsqueda WebSearch de empresas (decentriq, optiml, paretolabs, benetics, transcality); páginas de empresa abiertas sin fechas ni ofertas IT adecuadas (Frontend Intern de Pareto sin fecha)."
+          "note": "Revisadas empresas paretolabs y benetics; sin fechas visibles"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
-          "status": "ok",
-          "url": "https://jobs.lever.co/anybotics",
-          "offersReviewed": 8,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch en lever/greenhouse/ashby: DeepJudge, ANYbotics, Jua, Comparis (Personio); sin fecha de publicación fiable, no se añadieron."
+          "note": "No revisado en esta sesión por límite de tiempo"
         }
       },
       "companies": {}
@@ -393,52 +393,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=&location=Zürich&sort-by=date",
-          "offersReviewed": 60,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Software%20Engineer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Keywords buscadas (Frontend/React/Web/Software Engineer/QA/Tester/Test Automation/Junior/IT Support/Praktikum) en Zürich y Winterthur, 1-2 páginas; no se cubrieron todas las keywords ni páginas 3-5 ni todas las localidades. Fechas relativas: solo se añadieron ofertas con fecha de hace ≤5 días."
+          "note": "Keywords principales en Zürich/Winterthur, página 1"
         },
         "linkedin.com/jobs": {
           "status": "blocked",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirección a ch.linkedin.com y HTTP 429 Too Many Requests; no se insiste."
+          "note": "HTTP 429 en ch.linkedin.com"
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 20,
+          "offersReviewed": 16,
           "offersAdded": 0,
-          "note": "Listados leídos (Frontend y QA Zürich) pero sin fecha de publicación (ni en la ficha), por lo que no se añadieron."
+          "note": "Sin fechas en la web: no se pueden verificar"
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zürich/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página devolvió resultados no relacionados con el término (ofertas genéricas); sin ofertas IT aprovechables. Revisión parcial vía empresa Experis."
+          "note": "Devuelve resultados genéricos no filtrados (106.942), inservible"
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "url": "https://wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro de país solo ofrecía EE. UU.; sin ofertas de Suiza visibles."
+          "note": "Solo devuelve ofertas de EE.UU., filtro no funciona"
         },
         "join.com": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 10,
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Búsqueda WebSearch de empresas (decentriq, optiml, paretolabs, benetics, transcality); páginas de empresa abiertas sin fechas ni ofertas IT adecuadas (Frontend Intern de Pareto sin fecha)."
+          "note": "Revisadas empresas paretolabs y benetics; sin fechas visibles"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
-          "status": "ok",
-          "url": "https://jobs.lever.co/anybotics",
-          "offersReviewed": 8,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch en lever/greenhouse/ashby: DeepJudge, ANYbotics, Jua, Comparis (Personio); sin fecha de publicación fiable, no se añadieron."
+          "note": "No revisado en esta sesión por límite de tiempo"
         }
       },
       "companies": {}
