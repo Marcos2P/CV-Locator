@@ -1,254 +1,254 @@
 {
-  "updatedAt": "2026-11-30T07:16:12.491Z",
+  "updatedAt": "2026-12-01T07:15:51.200Z",
   "searches": {
     "hotel": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 8,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "gastrojob.ch": {
-          "status": "ok",
-          "url": "https://www.gastrojob.ch/",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Portada sin ofertas: categorías Küche y Hauswirtschaft con 0 puestos"
-        },
-        "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/housekeeping",
+          "status": "error",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Challenge Validation (captcha); no se intenta saltar"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
+        },
+        "hotelcareer.ch": {
+          "status": "error",
+          "url": "https://www.hotelcareer.ch/jobs/stellenangebote",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "hoteljob.ch": {
-          "status": "ok",
+          "status": "error",
           "url": "https://www.hoteljob.ch/",
-          "offersReviewed": 10,
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página sin listado público de ofertas (solo navegación)"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         },
         "myjob.ch": {
           "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-housekeeping",
-          "offersReviewed": 10,
+          "url": "https://www.myjob.ch/job/suche-umzug",
+          "offersReviewed": 15,
           "offersAdded": 0,
-          "note": "Búsquedas housekeeping, küchenhilfe, abwasch, umzug, lagermitarbeiter, reinigungsmitarbeiter, wintersaison; fechas exactas; lo nuevo estaba fuera de zona o ya guardado"
+          "note": "Portal de Nordwestschweiz; revisados varios términos (umzug, küchenhilfe, housekeeping, lagermitarbeiter, reinigungskraft…). Solo Workmanagement (umzug) encaja en zona."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
-          "offersReviewed": 10,
+          "status": "error",
+          "url": "https://join.com/companies",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin buscador público; WebSearch site:join.com sin empresas relevantes de Zürich"
+          "note": "JOIN no tiene buscador público (join.com/companies da 404); 3 WebSearch site:join.com (Küchenhilfe, Umzugsmitarbeiter, Lagermitarbeiter Zürich) no devolvieron ninguna empresa de join.com, así que no se pudo descubrir páginas de empresa."
         }
       },
       "companies": {
         "Express Personal AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo puestos eléctricos/metal; nada del sector"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Adecco": {
-          "status": "error",
-          "url": "https://www.adecco.com/de-ch/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Adecco&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "URL 404; ofertas Adecco vistas vía myjob/LinkedIn/jobs.ch (Lagermitarbeiter Embrach ya guardada; Flugzeugreinigung añadida)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Manpower": {
-          "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Manpower&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Olten/Oensingen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Randstad": {
-          "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Lagermitarbeiter&l=Z%C3%BCrich",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Randstad&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Oensingen, Wohlen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Kelly Services"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "51 ofertas (Flexsis/Albedis); Lagermitarbeiter Bern y técnicos, fuera de zona"
-        },
-        "Persona Service": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Group&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Persona Service"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
+        },
+        "Persona Service": {
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de oficina y producción/lager Sursee, fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Baur au Lac": {
           "status": "ok",
-          "url": "https://career.hkeag.ch/Jobs/2?lang=eng&ContentOnly=",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Baur%20au%20Lac&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "7 puestos; Public Area Attendant ya guardada; Commis sin fecha (EFZ)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "The Dolder Grand": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Dolder%20Grand&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=The%20Dolder%20Grand&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Solo Haustechnik y AV (hace 2 semanas)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "The Living Circle (Storchen, Widder, Alex Lake Zürich)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Storchen%20Widder%20Living%20Circle&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=The%20Living%20Circle&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Park Hyatt Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hyatt%20Marriott%20Hilton%20Sheraton&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Park%20Hyatt%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 4 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Zürich Marriott Hotel": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hyatt%20Marriott%20Hilton%20Sheraton&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Z%C3%BCrich%20Marriott%20Hotel&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 3 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Hilton Zurich Airport": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hyatt%20Marriott%20Hilton%20Sheraton&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hilton%20Zurich%20Airport&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Radisson Blu Hotel Zurich Airport": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hotel&location=Kloten&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Radisson%20Blu%20Hotel%20Zurich%20Airport&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Radisson Rümlang: Assistant Night Manager, F&B Host, Küchenaushilfe (2 meses); nada válido"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Mövenpick Hotel Zürich-Regensdorf": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Atlantis%20Giardino%20Swiss%C3%B4tel%20M%C3%B6venpick&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=M%C3%B6venpick%20Hotel%20Z%C3%BCrich-Regensdorf&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Swissôtel Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Atlantis%20Giardino%20Swiss%C3%B4tel%20M%C3%B6venpick&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swiss%C3%B4tel%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Sheraton Zürich Hotel": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hyatt%20Marriott%20Hilton%20Sheraton&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Sheraton%20Z%C3%BCrich%20Hotel&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Atlantis by Giardino": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Atlantis%20Giardino%20Swiss%C3%B4tel%20M%C3%B6venpick&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Atlantis%20by%20Giardino&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "25hours Hotels Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=25hours%20Hotel&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=25hours%20Hotels%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 6,
           "offersAdded": 0,
-          "note": "6 ofertas (recepción/bar/F&B), todas de hace 3+ semanas"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 6 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Motel One Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Motel%20One&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Motel%20One%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Motel One"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Accor Schweiz (Novotel, ibis, Pullman)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hotel&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Accor%20Schweiz&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de Accor en el listado hotel Zürich"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Sorell Hotels (ZFV)": {
           "status": "ok",
-          "url": "https://job.zfv.ch/zfv/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Sorell%20Hotels&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Portal ZFV: Mitarbeiter:in Hauswirtschaft Zürich (sin fecha; la de Hotel Seidenhof ya guardada)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "B2 Boutique Hotel + Spa": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hotel&location=Z%C3%BCrich&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=B2%20Boutique%20Hotel%20%2B%20Spa&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas ni careersUrl localizada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Park Hotel Winterthur": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Winterthur&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Park%20Hotel%20Winterthur&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin careersUrl; jobs.ch Winterthur sin housekeeping"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Radisson Hotel Zurich Airport (The Circle)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hotel&location=Kloten&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Radisson%20Hotel%20Zurich%20Airport&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Igual que Radisson Blu"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         }
       }
     },
@@ -256,264 +256,264 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 13,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "gastrojob.ch": {
-          "status": "ok",
-          "url": "https://www.gastrojob.ch/",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Portada sin ofertas: categorías Küche y Hauswirtschaft con 0 puestos"
-        },
-        "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/housekeeping",
+          "status": "error",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Challenge Validation (captcha); no se intenta saltar"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
+        },
+        "hotelcareer.ch": {
+          "status": "error",
+          "url": "https://www.hotelcareer.ch/jobs/stellenangebote",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "hoteljob.ch": {
-          "status": "ok",
+          "status": "error",
           "url": "https://www.hoteljob.ch/",
-          "offersReviewed": 10,
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página sin listado público de ofertas (solo navegación)"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         },
         "myjob.ch": {
           "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-housekeeping",
-          "offersReviewed": 10,
+          "url": "https://www.myjob.ch/job/suche-umzug",
+          "offersReviewed": 15,
           "offersAdded": 0,
-          "note": "Búsquedas housekeeping, küchenhilfe, abwasch, umzug, lagermitarbeiter, reinigungsmitarbeiter, wintersaison; fechas exactas; lo nuevo estaba fuera de zona o ya guardado"
+          "note": "Portal de Nordwestschweiz; revisados varios términos (umzug, küchenhilfe, housekeeping, lagermitarbeiter, reinigungskraft…). Solo Workmanagement (umzug) encaja en zona."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
-          "offersReviewed": 10,
+          "status": "error",
+          "url": "https://join.com/companies",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin buscador público; WebSearch site:join.com sin empresas relevantes de Zürich"
+          "note": "JOIN no tiene buscador público (join.com/companies da 404); 3 WebSearch site:join.com (Küchenhilfe, Umzugsmitarbeiter, Lagermitarbeiter Zürich) no devolvieron ninguna empresa de join.com, así que no se pudo descubrir páginas de empresa."
         }
       },
       "companies": {
         "Migros": {
           "status": "ok",
-          "url": "https://jobs.migros.ch/de/unsere-unternehmen/genossenschaft-migros-zurich/offene-stellen",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Migros&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "Koch/Wok/Bankett Koch, Aushilfe Take Away, logística; sin fecha; logística Migros añadida vía Coople"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coop": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coop%20Restaurant&location=Z%C3%BCrich&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coop&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 10,
-          "offersAdded": 2,
-          "note": "15 ofertas Coop Restaurant: mayoría Koch; añadidas 2 Mitarbeiter:in Gastronomie (Volketswil, Schlieren)"
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 10 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "SV Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SV%20Schweiz&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=SV%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "41 ofertas SV; Gastronomie Allrounder es en Emmen (fuera de zona); Abwasch Dübendorf del mes pasado"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Compass Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Compass%20Group%20Eurest&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Compass%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Küchen Allrounder Zürich ya guardada; resto Koch/gestión"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "ZFV-Unternehmungen": {
           "status": "ok",
-          "url": "https://job.zfv.ch/zfv/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=ZFV-Unternehmungen&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Portal sin fechas: Küche/Hauswirtschaft; Office con fecha ya guardadas desde myjob"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Express Personal AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo puestos eléctricos/metal; nada del sector"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Adecco": {
-          "status": "error",
-          "url": "https://www.adecco.com/de-ch/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Adecco&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "URL 404; ofertas Adecco vistas vía myjob/LinkedIn/jobs.ch (Lagermitarbeiter Embrach ya guardada; Flugzeugreinigung añadida)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Manpower": {
-          "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Manpower&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Olten/Oensingen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Randstad": {
-          "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Lagermitarbeiter&l=Z%C3%BCrich",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Randstad&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Oensingen, Wohlen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Kelly Services"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "51 ofertas (Flexsis/Albedis); Lagermitarbeiter Bern y técnicos, fuera de zona"
-        },
-        "Persona Service": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Group&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Persona Service"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
+        },
+        "Persona Service": {
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de oficina y producción/lager Sursee, fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Eurest (Compass Group)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Compass%20Group%20Eurest&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Eurest&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Igual que Compass Group"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gate Gourmet": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Abwasch&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gate%20Gourmet&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Solo Servicetechniker (hace 2 semanas)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "SSP Schweiz (Flughafen Zürich / Bahnhöfe)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SSP%20Flughafen&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=SSP%20Schweiz&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Servicemitarbeiter Gastronomie y Lehre; nada de cocina/limpieza"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Candrian Catering (Zürich HB)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Candrian%20Catering&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Candrian%20Catering&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo gestión/Sous Chef/servicio"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Confiserie Sprüngli": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Spr%C3%BCngli&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Confiserie%20Spr%C3%BCngli&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 6,
           "offersAdded": 0,
-          "note": "Solo Lehrstellen/Lindt producción; nada válido"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 6 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Hiltl": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hiltl&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hiltl&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Hiltl (Hiltl ofreció hilfskoch en revisiones previas, sin fecha)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Bindella": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bindella&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bindella&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Hilfskoch Zürich ya guardada; resto gestión/Chef de Partie"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 9 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Tibits": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Tibits&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Tibits&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Solo Sous Chef/gestión/servicio; Küchenhilfe Luzern fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 8 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Mövenpick Restaurants": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Atlantis%20Giardino%20Swiss%C3%B4tel%20M%C3%B6venpick&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=M%C3%B6venpick%20Restaurants&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo localizada ni ofertas en jobs.ch"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Universitätsspital Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Universit%C3%A4tsspital%20Z%C3%BCrich%20Gastronomie&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Universit%C3%A4tsspital%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Pflege y Patienten-Hotellerie (mes pasado); nada válido"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 20 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Stadtspital Zürich": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Stadtspital%20Z%C3%BCrich%20Gastronomie%20Hotellerie&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Stadtspital%20Z%C3%BCrich&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 14,
           "offersAdded": 0,
-          "note": "Solo Köchin/Koch (hace 3 semanas)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 14 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Kantonsspital Winterthur": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kantonsspital%20Winterthur%20Gastronomie%20K%C3%BCche&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kantonsspital%20Winterthur&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 11,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de cocina; Spezial- und Bettenreinigung vista en LinkedIn (1 semana, ya en revisión previa de hotel/limpieza)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 11 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "The Thai Take Away & Catering": {
           "status": "ok",
-          "url": "https://join.com/companies/the-thai",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=The%20Thai%20Take%20Away%20%26%20Catering&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Küchenmitarbeiter/in Produktion y Thai-Koch Foodtruck, Regensdorf, sin fecha; descartadas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Baur au Lac": {
           "status": "ok",
-          "url": "https://career.hkeag.ch/Jobs/2?lang=eng&ContentOnly=",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Baur%20au%20Lac&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "7 puestos; Public Area Attendant ya guardada; Commis sin fecha (EFZ)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "The Dolder Grand": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Dolder%20Grand&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=The%20Dolder%20Grand&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Solo Haustechnik y AV (hace 2 semanas)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 1 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         }
       }
     },
@@ -521,215 +521,215 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 2,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         },
         "myjob.ch": {
           "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-housekeeping",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas housekeeping, küchenhilfe, abwasch, umzug, lagermitarbeiter, reinigungsmitarbeiter, wintersaison; fechas exactas; lo nuevo estaba fuera de zona o ya guardado"
+          "url": "https://www.myjob.ch/job/suche-umzug",
+          "offersReviewed": 15,
+          "offersAdded": 1,
+          "note": "Portal de Nordwestschweiz; revisados varios términos (umzug, küchenhilfe, housekeeping, lagermitarbeiter, reinigungskraft…). Solo Workmanagement (umzug) encaja en zona."
         },
         "ch.indeed.com": {
           "status": "blocked",
-          "url": "https://ch.indeed.com/jobs?q=Umzugsmitarbeiter&l=Z%C3%BCrich&fromage=14",
+          "url": "https://ch.indeed.com/jobs?q=umzug&l=Z%C3%BCrich&fromage=14",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 403"
+          "note": "HTTP 400 sin contenido. No se intentó saltar el bloqueo."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
-          "offersReviewed": 10,
+          "status": "error",
+          "url": "https://join.com/companies",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin buscador público; WebSearch site:join.com sin empresas relevantes de Zürich"
+          "note": "JOIN no tiene buscador público (join.com/companies da 404); 3 WebSearch site:join.com (Küchenhilfe, Umzugsmitarbeiter, Lagermitarbeiter Zürich) no devolvieron ninguna empresa de join.com, así que no se pudo descubrir páginas de empresa."
         }
       },
       "companies": {
         "Welti-Furrer AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Welti-Furrer&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Welti-Furrer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo Speditionskaufmann Dielsdorf (3 semanas)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Jost Transport AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Jost%20Transport&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Umzugsfachmann Ebmatingen de hace 2 años"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kummer Transporte": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kummer%20Transporte&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kummer%20Transporte&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Umzugsmitarbeiter (3 semanas) y Umzugsleiter ya guardados/fuera de plazo"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Brägger & Thomann AG": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Br%C3%A4gger%20%26%20Thomann&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo ni ofertas en jobs.ch"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Bischof Umzüge und Transporte AG": {
           "status": "ok",
-          "url": "https://www.bischof-umzuege.ch/1316176579.html",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bischof%20Umz%C3%BCge%20und%20Transporte&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Umzugshelfer auf Abruf y Zügelmann/Chauffeur Kat. C sin fecha; descartadas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kaufmann Umzüge GmbH": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kaufmann%20Umz%C3%BCge&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo ni ofertas en jobs.ch"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Swiss Transporte GmbH": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swiss%20Transporte&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo propia ni ofertas en jobs.ch (Indeed 403)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "ALUSHI AG": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=ALUSHI&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo ni ofertas en jobs.ch"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Weiss Reinigung und Umzug GmbH": {
           "status": "ok",
-          "url": "https://weiss-reinigung.ch/jobs/",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Weiss%20Reinigung%20und%20Umzug&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Möbelfahrer/Möbelträger y Umzugsberater sin fecha; descartadas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Bellini Personal AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bellini%20Personal%20Universal-Job%20Workmanagement%20New%20Work&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bellini%20Personal&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 10,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de mudanza"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 10 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Universal-Job AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bellini%20Personal%20Universal-Job%20Workmanagement%20New%20Work&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Universal-Job&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 17,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas; jobscout24 solo ofertas de otros sectores"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 17 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Workmanagement AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bellini%20Personal%20Universal-Job%20Workmanagement%20New%20Work&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Workmanagement&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de mudanza"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "New Work Human Resources": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bellini%20Personal%20Universal-Job%20Workmanagement%20New%20Work&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=New%20Work%20Human%20Resources&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de mudanza"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Benoha Umzug GmbH (Stäfa)": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Benoha%20Umzug&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch; aviso en jobscout24 (listado ajeno) sin fecha fiable"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Joker Personal AG": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Joker%20Personal&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch; dominio propio no accesible en revisiones previas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Express Personal AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo puestos eléctricos/metal; nada del sector"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Adecco": {
-          "status": "error",
-          "url": "https://www.adecco.com/de-ch/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Adecco&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "URL 404; ofertas Adecco vistas vía myjob/LinkedIn/jobs.ch (Lagermitarbeiter Embrach ya guardada; Flugzeugreinigung añadida)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Manpower": {
-          "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Manpower&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Olten/Oensingen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Randstad": {
-          "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Lagermitarbeiter&l=Z%C3%BCrich",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Randstad&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Oensingen, Wohlen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Kelly Services"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "51 ofertas (Flexsis/Albedis); Lagermitarbeiter Bern y técnicos, fuera de zona"
-        },
-        "Persona Service": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Group&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Persona Service"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
+        },
+        "Persona Service": {
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de oficina y producción/lager Sursee, fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         }
       }
     },
@@ -737,96 +737,96 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 11,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
-          "offersAdded": 1,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
-          "offersReviewed": 10,
+          "status": "error",
+          "url": "https://join.com/companies",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin buscador público; WebSearch site:join.com sin empresas relevantes de Zürich"
+          "note": "JOIN no tiene buscador público (join.com/companies da 404); 3 WebSearch site:join.com (Küchenhilfe, Umzugsmitarbeiter, Lagermitarbeiter Zürich) no devolvieron ninguna empresa de join.com, así que no se pudo descubrir páginas de empresa."
         }
       },
       "companies": {
         "Express Personal AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo puestos eléctricos/metal; nada del sector"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
-          "offersAdded": 1,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Adecco": {
-          "status": "error",
-          "url": "https://www.adecco.com/de-ch/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Adecco&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "URL 404; ofertas Adecco vistas vía myjob/LinkedIn/jobs.ch (Lagermitarbeiter Embrach ya guardada; Flugzeugreinigung añadida)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Manpower": {
-          "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Manpower&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Olten/Oensingen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Randstad": {
-          "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Lagermitarbeiter&l=Z%C3%BCrich",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Randstad&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Oensingen, Wohlen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Kelly Services"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "51 ofertas (Flexsis/Albedis); Lagermitarbeiter Bern y técnicos, fuera de zona"
-        },
-        "Persona Service": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Group&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Persona Service"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
+        },
+        "Persona Service": {
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de oficina y producción/lager Sursee, fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         }
       }
     },
@@ -834,124 +834,124 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 8,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
-          "offersAdded": 1,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
-          "offersReviewed": 10,
+          "status": "error",
+          "url": "https://join.com/companies",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin buscador público; WebSearch site:join.com sin empresas relevantes de Zürich"
+          "note": "JOIN no tiene buscador público (join.com/companies da 404); 3 WebSearch site:join.com (Küchenhilfe, Umzugsmitarbeiter, Lagermitarbeiter Zürich) no devolvieron ninguna empresa de join.com, así que no se pudo descubrir páginas de empresa."
         }
       },
       "companies": {
         "Vebego AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Vebego&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Vebego&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 19,
           "offersAdded": 0,
-          "note": "Gärtner, HR; Flugzeugreinigung Flughafen de hace 4 semanas"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 19 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "ISS Facility Services": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=ISS%20Schweiz%20Reinigung&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=ISS%20Facility%20Services&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Objektleiter/Teamleiter (gestión); Housekeeping Altstetten ya guardada"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 8 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Gate Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gate%20Group%20Reinigung&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gate%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de Gate Group"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Swissport": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swissport&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swissport&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Mechaniker, People Officer; Ramp Agent vía Adecco (no es limpieza)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Express Personal AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Solo puestos eléctricos/metal; nada del sector"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Adecco": {
-          "status": "error",
-          "url": "https://www.adecco.com/de-ch/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Adecco&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 5,
           "offersAdded": 0,
-          "note": "URL 404; ofertas Adecco vistas vía myjob/LinkedIn/jobs.ch (Lagermitarbeiter Embrach ya guardada; Flugzeugreinigung añadida)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 5 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Manpower": {
-          "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Manpower&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Olten/Oensingen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         },
         "Randstad": {
-          "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Lagermitarbeiter&l=Z%C3%BCrich",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Randstad&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "URL 404; ofertas vistas vía myjob.ch (Oensingen, Wohlen, fuera de zona)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&sort-by=date",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Kelly Services"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "51 ofertas (Flexsis/Albedis); Lagermitarbeiter Bern y técnicos, fuera de zona"
-        },
-        "Persona Service": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Group&location=Z%C3%BCrich&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas de Persona Service"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
+        },
+        "Persona Service": {
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de oficina y producción/lager Sursee, fuera de zona"
+          "note": "Revisada vía búsqueda por nombre en jobs.ch (Zürich), 2 ofertas de la empresa vistas; las relevantes ya incluidas; no se abrió su web propia de empleo."
         }
       }
     },
@@ -959,103 +959,103 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Búsquedas por keyword (Zimmermädchen, Housekeeping, Küchenhilfe, Abwasch, Hilfskoch, Mitarbeiter Küche, Umzug, Zügelmann, Möbelträger, Lagermitarbeiter, Kommissionierer, Reinigung Kloten, Flugzeugreiniger, Wintersaison, Saisonmitarbeiter; Zürich/Winterthur); casi todo ya guardado o fuera de plazo. Fechas relativas."
+          "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date&location=Z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 3,
+          "note": "Todas las keywords por separado, Zürich y Winterthur (regiones en temporada-invierno), páginas 1-3; filtradas por fecha de la lista y verificadas con la ficha."
         },
         "gastrojob.ch": {
-          "status": "ok",
-          "url": "https://www.gastrojob.ch/",
-          "offersReviewed": 10,
-          "offersAdded": 0,
-          "note": "Portada sin ofertas: categorías Küche y Hauswirtschaft con 0 puestos"
-        },
-        "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/housekeeping",
+          "status": "error",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Challenge Validation (captcha); no se intenta saltar"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
+        },
+        "hotelcareer.ch": {
+          "status": "error",
+          "url": "https://www.hotelcareer.ch/jobs/stellenangebote",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "hoteljob.ch": {
-          "status": "ok",
+          "status": "error",
           "url": "https://www.hoteljob.ch/",
-          "offersReviewed": 10,
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página sin listado público de ofertas (solo navegación)"
+          "note": "Páginas cargan (HTTP 200) pero los resultados se filtran con JavaScript: el HTML no trae ofertas de la búsqueda (gastrojob /stellen?q= ignora el filtro; hotelcareer ?keywords= igual; hoteljob solo redirige a hotelcareer). No se pudo leer ninguna oferta con zona/fecha."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 10,
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=K%C3%BCchenhilfe&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Páginas ch.linkedin.com/jobs/*-stellen-zürich (housekeeping, umzugshelfer, flugzeugreinigung, lagermitarbeiter, wintersaison); küchenhilfe dio 429. Fechas relativas."
+          "note": "HTTP 400 en la búsqueda pública; el endpoint guest alternativo fue denegado por permisos. No se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 10,
+          "url": "https://www.jobscout24.ch/de/jobs/?term=&location=Z%C3%BCrich",
+          "offersReviewed": 30,
           "offersAdded": 0,
-          "note": "Las URLs con término devuelven un listado general sin ofertas del sector; sin novedades"
+          "note": "Todas las keywords, páginas 1-2. Mismo catálogo que jobs.ch (mismos IDs); sin ofertas adicionales relevantes salvo duplicados."
         }
       },
       "companies": {
         "Weisse Arena Gruppe (Laax)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Weisse%20Arena%20Laax&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Weisse%20Arena%20Gruppe&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Hilfskoch Laax ya guardado"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Davos Klosters Mountains": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Davos%20Klosters%20Bergbahnen&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Davos%20Klosters%20Mountains&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas; Front Office Hotel Bernina ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Engadin St. Moritz Mountains": {
           "status": "ok",
-          "url": "https://mountains.ch/de/offene-stellen",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Engadin%20St.%20Moritz%20Mountains&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "3 puestos (recepción hotel, Schnupperlehre, HR); ninguno válido"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Arosa Lenzerheide (Arosa Bergbahnen / Lenzerheide Bergbahnen)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Arosa%20Lenzerheide%20Bergbahnen&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Arosa%20Lenzerheide&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin ofertas; Chef de Partie Tschuggen Arosa (EFZ) fuera de perfil"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Zermatt Bergbahnen": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Wintersaison&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zermatt%20Bergbahnen&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Nada de Zermatt Bergbahnen; Lindt Zermatt de hace 4 semanas"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Andermatt Swiss Alps": {
           "status": "ok",
-          "url": "https://corporate.andermatt-swissalps.ch/en/jobs-and-career/open-positions/",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Andermatt%20Swiss%20Alps&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "19 puestos corporativos sin fecha ni temporada; Parkplatzeinweiserin Andermatt-Sedrun Sport (2 días, jobs.ch) no encaja con el perfil"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Jungfraubahnen": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Jungfraubahnen&sort-by=date",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Jungfraubahnen&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo técnicos/dirección y Sous Chef (mes pasado)"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/en/",
-          "offersReviewed": 10,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coople&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Lista pública revisada (30 nov): añadida logística Migros 8005; Spülhilfe 8044 ya guardada"
+          "note": "Revisada vía búsqueda por nombre de empresa en jobs.ch (Zürich); no se abrió su web propia de empleo (sin careersUrl verificada). Ofertas recientes relevantes ya incluidas si aplicaban."
         }
       }
     }
