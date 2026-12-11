@@ -9,7 +9,7 @@ El mensaje de la tarea te dice cuál es tu **GRUPO**:
 | Tarea | GRUPO | Hora (Europe/Zurich) | Búsquedas |
 |---|---|---|---|
 | Cv-Locator · IT | `it` | 7:00 | frontend-react, fullstack-ts, qa-test, junior-it |
-| Cv-Locator · general | `general` | 8:00 | ⭐ hotel, ⭐ kueche, ⭐ umzug, lager, reinigung-flughafen, temporada-invierno |
+| Cv-Locator · general | `general` | 8:00 | ⭐ hotel, ⭐ kueche, ⭐ umzug, ⭐ taller, lager, reinigung-flughafen, temporada-invierno |
 
 En todos los comandos de abajo, sustituye `<GRUPO>` por `it` o `general`.
 
@@ -68,12 +68,12 @@ viejos que ya dan 404/410).
     suizas o que aceptan trabajar desde Suiza / zona horaria CET. En LinkedIn usa el filtro remoto (`&f_WT=2`).
 - **Varias páginas:** revisa al menos las páginas 1 a 3 de resultados (hasta la 5 si siguen saliendo ofertas
   recientes).
-- **Búsquedas prioritarias (⭐ `"priority": true`: hotel, kueche, umzug), más a fondo:** son lo que más le
-  interesa al usuario (housekeeping en hoteles, friegaplatos / ayudante de cocina y mudanzas). **Empieza por
+- **Búsquedas prioritarias (⭐ `"priority": true`: hotel, kueche, umzug, taller), más a fondo:** son lo que más le
+  interesa al usuario (housekeeping en hoteles, friegaplatos / ayudante de cocina, mudanzas y talleres de coche). **Empieza por
   ellas** y dales el tiempo que haga falta. En jobs.ch, LinkedIn, jobscout24 y myjob.ch busca **cada keyword por
   separado** (no agrupadas), en Zürich, Winterthur y en las localidades de la zona, y recorre las páginas 1 a 5
   mientras salgan ofertas dentro de `maxAgeDays`. En las empresas de su lista (hoteles, restaurantes,
-  caterings, hospitales, empresas de mudanzas) abre su página de empleo aunque los portales no las muestren.
+  caterings, hospitales, empresas de mudanzas, garajes) abre su página de empleo aunque los portales no las muestren.
   No tienen máximo de ofertas por día.
 - **Grupo IT, más a fondo:** esta tarea tiene la sesión entera solo para IT. En jobs.ch y LinkedIn busca **cada
   keyword** por separado, en Zürich, Winterthur y remoto, y recorre las páginas mientras salgan ofertas dentro de
@@ -95,6 +95,13 @@ Direcciones útiles:
   Muchas ofertas son de agencias (Bellini Personal, Universal-Job, Workmanagement, New Work…) y "auf Abruf"
   (por horas): inclúyelas, indicando "auf Abruf" en `workload`/`employmentType`. Indica en `language` si piden
   carné de conducir (Führerausweis Kat. B / C) porque el del usuario está en trámite (duplicado).
+- **Talleres de coche (`taller`)**: de todo lo relacionado con coches: mecánica (Automobil-Mechatroniker/-Fachmann,
+  Hilfsmechaniker, Werkstatthelfer), ruedas (Pneumonteur, Pneuwechsler), chapa y pintura (Carrosseriespengler,
+  Lackierer, Hilfskraft Carrosserie), limpieza y preparación de vehículos (Fahrzeugaufbereiter, Autowäscher,
+  Car Cleaner en garajes, lavaderos y alquiler de coches del aeropuerto). El usuario **no tiene título de mecánico
+  (EFZ)**: incluye también las que lo piden, pero ponlo en `requirements` y prioriza las de ayudante, ruedas y
+  limpieza. Indica en `language` si piden carné de conducir (el suyo está en trámite). Las temporales de cambio
+  de ruedas (Pneusaison, oct–dic y mar–may) son buenas: inclúyelas indicando "temporal".
 - **join.com**: muchas startups y pymes suizas publican **solo** aquí. JOIN **no tiene buscador público**
   (`join.com/jobs` pide login), pero la página de cada empresa sí es pública y trae fecha y lugar. Hazlo así:
   1. **Descubre empresas** con WebSearch, una búsqueda por keyword y zona: `site:join.com/companies <TÉRMINO> Zürich`,
@@ -238,10 +245,10 @@ Responde en español con:
 ## Reglas
 
 - Grupo general: calidad antes que cantidad, máximo ~15 ofertas nuevas por búsqueda y día, **salvo las prioritarias
-  (⭐ hotel, kueche, umzug), que no tienen máximo**. Grupo IT: sin máximo.
+  (⭐ hotel, kueche, umzug, taller), que no tienen máximo**. Grupo IT: sin máximo.
 - Solo añadas ofertas a búsquedas **de tu GRUPO** (el script rechaza las demás).
 - Solo cuentan ofertas dentro de las `areas` de cada búsqueda (general: Zürich/Winterthur + 20 km, Zürich + 25 km en `umzug`, y las regiones de montaña en `temporada-invierno`;
   IT: Zürich + 40 km, Winterthur + 20 km y remoto en Suiza).
-- El usuario vive en Sirnach TG y habla español (nativo), inglés (B2) y alemán (A1). Si una oferta exige
+- El usuario vive en Adliswil ZH y habla español (nativo), inglés (B2) y alemán (A1). Si una oferta exige
   alemán C1 o nativo, inclúyela igualmente pero indícalo en `language`.
 - No modifiques otros archivos del repo (solo `jobs.json` y `coverage-<GRUPO>.json`).
