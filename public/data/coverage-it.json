@@ -1,56 +1,56 @@
 {
-  "updatedAt": "2026-12-19T06:07:26.373Z",
+  "updatedAt": "2026-12-20T06:06:34.040Z",
   "searches": {
     "frontend-react": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Frontend%20Developer&location=Zürich&sort-by=date",
-          "offersReviewed": 5,
+          "url": "https://www.jobs.ch/de/stellenangebote/",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Solo una keyword y página 1; fechas relativas ('Last week'): solo se aceptaron las de ≤2 semanas."
+          "note": "Solo pág.1 de varias keywords principales"
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/frontend-developer-stellen-zürich",
-          "offersReviewed": 60,
-          "offersAdded": 11,
-          "note": "Solo páginas públicas (60 resultados, sin login); fechas relativas convertidas. Búsqueda por keyword principal; resto de keywords no recorridas por separado."
+          "status": "blocked",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "HTTP 429 Too Many Requests"
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/All/Zurich",
-          "offersReviewed": 24,
+          "url": "https://swissdevjobs.ch/jobs/",
+          "offersReviewed": 39,
           "offersAdded": 0,
-          "note": "Listado sin fechas de publicación: no se pudo comprobar la antigüedad, no se añadió nada."
+          "note": "Solo pág.1 y keywords principales; swissdevjobs sin fechas (no se añaden sin fecha fiable)"
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Resultados irrelevantes (no IT) y sin fechas; nada añadido."
+          "note": "https://www.jobscout24.ch/de/jobs/<término>/zuerich/ devuelve listado genérico no filtrado y sin fechas; no utilizable"
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs/search?query=frontend&location=Zurich",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 410 Gone en la dirección probada."
+          "note": "https://wearedevelopers.com/en/jobs/search?country=CH respondió 410 Gone"
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 7,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo se abrieron Pareto Labs y Benetics (sin fecha ni ofertas dev encajables). No se hicieron búsquedas de descubrimiento de empresas."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Búsquedas en plataformas de startups (WebSearch) no realizadas en esta ejecución."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       },
       "companies": {
@@ -59,116 +59,116 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Rockstar Recruiting AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Experis (ManpowerGroup)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Digitec Galaxus AG": {
           "status": "error",
-          "url": "https://www.galaxus.ch/en/jobs",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 503 en https://www.galaxus.ch/en/jobs. Oferta de Digitec Galaxus añadida vía LinkedIn."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Pareto Labs": {
-          "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 3,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "3 ofertas (AI Engineer, 2 prácticas) sin fecha publicada; no añadidas."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Andeo AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "ELCA Informatique SA": {
           "status": "error",
-          "url": "https://careers.elca.ch",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "careers.elca.ch redirige (302) a https://elca-careers.com/, que no se llegó a abrir."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Prime21": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Impact Recruitment": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       }
     },
     "fullstack-ts": {
       "sources": {
         "jobs.ch": {
-          "status": "error",
+          "status": "ok",
+          "url": "https://www.jobs.ch/de/stellenangebote/",
+          "offersReviewed": 40,
+          "offersAdded": 3,
+          "note": "Solo pág.1 de varias keywords principales"
+        },
+        "linkedin.com/jobs": {
+          "status": "blocked",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
-        },
-        "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/frontend-developer-stellen-zürich",
-          "offersReviewed": 60,
-          "offersAdded": 19,
-          "note": "Solo páginas públicas (60 resultados, sin login); fechas relativas convertidas. Búsqueda por keyword principal; resto de keywords no recorridas por separado. Para fullstack se reutilizó la lista de frontend (que incluye fullstack) y la de IT support/QA."
+          "note": "HTTP 429 Too Many Requests"
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/All/Zurich",
+          "url": "https://swissdevjobs.ch/jobs/",
           "offersReviewed": 24,
           "offersAdded": 0,
-          "note": "Listado sin fechas de publicación: no se pudo comprobar la antigüedad, no se añadió nada."
+          "note": "Solo pág.1 y keywords principales; swissdevjobs sin fechas (no se añaden sin fecha fiable)"
         },
         "jobscout24.ch": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
+          "note": "https://www.jobscout24.ch/de/jobs/<término>/zuerich/ devuelve listado genérico no filtrado y sin fechas; no utilizable"
         },
         "wearedevelopers.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Misma web con 410 en frontend-react; no se probó otra dirección."
+          "note": "https://wearedevelopers.com/en/jobs/search?country=CH respondió 410 Gone"
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 7,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo se abrieron Pareto Labs y Benetics (sin fecha ni ofertas dev encajables). No se hicieron búsquedas de descubrimiento de empresas."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Búsquedas en plataformas de startups (WebSearch) no realizadas en esta ejecución."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       },
       "companies": {
@@ -177,161 +177,161 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Unic": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Merkle Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Zühlke": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "AdNovum": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Netcetera": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Ergon Informatik": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Swisscom": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "SBB": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "On": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Beekeeper": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Scandit": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Smallpdf": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Yokoy": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Sherpany": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "SMG Swiss Marketplace Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Ringier": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "TX Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Migros-Genossenschafts-Bund (IT)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Zurich Insurance": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Swiss Re": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "UBS": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar. Empresa sin revisar individualmente."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Benetics AI": {
-          "status": "ok",
-          "url": "https://join.com/companies/benetics",
-          "offersReviewed": 4,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "4 ofertas, ninguna de desarrollo (ventas/marketing/operaciones)."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       }
     },
@@ -339,52 +339,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=QA%20Engineer&location=Zürich&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/",
           "offersReviewed": 20,
-          "offersAdded": 1,
-          "note": "Solo una keyword y página 1; fechas relativas ('Last week'): solo se aceptaron las de ≤2 semanas."
+          "offersAdded": 0,
+          "note": "Solo pág.1 de varias keywords principales"
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/qa-engineer-stellen-zürich",
-          "offersReviewed": 60,
-          "offersAdded": 12,
-          "note": "Solo páginas públicas (60 resultados, sin login); fechas relativas convertidas. Búsqueda por keyword principal; resto de keywords no recorridas por separado."
+          "status": "blocked",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "HTTP 429 Too Many Requests"
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/All/Zurich",
-          "offersReviewed": 24,
+          "url": "https://swissdevjobs.ch/jobs/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Listado sin fechas de publicación: no se pudo comprobar la antigüedad, no se añadió nada."
+          "note": "Solo pág.1 y keywords principales; swissdevjobs sin fechas (no se añaden sin fecha fiable)"
         },
         "jobscout24.ch": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
+          "note": "https://www.jobscout24.ch/de/jobs/<término>/zuerich/ devuelve listado genérico no filtrado y sin fechas; no utilizable"
         },
         "wearedevelopers.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Misma web con 410 en frontend-react; no se probó otra dirección."
+          "note": "https://wearedevelopers.com/en/jobs/search?country=CH respondió 410 Gone"
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Búsquedas en plataformas de startups (WebSearch) no realizadas en esta ejecución."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       },
       "companies": {}
@@ -393,52 +393,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Junior%20Developer&location=Zürich&sort-by=date",
+          "url": "https://www.jobs.ch/de/stellenangebote/",
           "offersReviewed": 10,
-          "offersAdded": 3,
-          "note": "Solo una keyword y página 1; fechas relativas ('Last week'): solo se aceptaron las de ≤2 semanas."
+          "offersAdded": 0,
+          "note": "Solo pág.1 de varias keywords principales"
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/junior-developer-stellen-zürich",
-          "offersReviewed": 60,
-          "offersAdded": 8,
-          "note": "Solo páginas públicas (60 resultados, sin login); fechas relativas convertidas. Búsqueda por keyword principal; resto de keywords no recorridas por separado."
+          "status": "blocked",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "HTTP 429 Too Many Requests"
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/All/Zurich",
+          "url": "https://swissdevjobs.ch/jobs/",
           "offersReviewed": 24,
           "offersAdded": 0,
-          "note": "Listado sin fechas de publicación: no se pudo comprobar la antigüedad, no se añadió nada."
+          "note": "Solo pág.1 y keywords principales; swissdevjobs sin fechas (no se añaden sin fecha fiable)"
         },
         "jobscout24.ch": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
+          "note": "https://www.jobscout24.ch/de/jobs/<término>/zuerich/ devuelve listado genérico no filtrado y sin fechas; no utilizable"
         },
         "wearedevelopers.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Misma web con 410 en frontend-react; no se probó otra dirección."
+          "note": "https://wearedevelopers.com/en/jobs/search?country=CH respondió 410 Gone"
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No revisada en esta ejecución (límite de tiempo); sin comprobar."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Búsquedas en plataformas de startups (WebSearch) no realizadas en esta ejecución."
+          "note": "NO REVISADO: se agotó el tiempo/presupuesto de la sesión; revisar en la próxima ejecución"
         }
       },
       "companies": {}
