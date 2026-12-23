@@ -1,121 +1,121 @@
 {
-  "updatedAt": "2026-12-22T06:09:43.312Z",
+  "updatedAt": "2026-12-23T06:11:31.413Z",
   "searches": {
     "frontend-react": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=...&location=...&sort-by=date",
-          "offersReviewed": 491,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=<keyword>&location=Zürich|Winterthur&sort-by=date",
+          "offersReviewed": 19,
           "offersAdded": 0,
-          "note": "Todas las keywords x 9 lugares (Zürich, Winterthur, Zug, Baden, Schaffhausen, Frauenfeld, Rapperswil-Jona, Uster, Remote), páginas 1-2; filtrado por zona/fecha/relevancia"
+          "note": "Todas las keywords, Zürich y Winterthur, páginas 1-3."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "HTTP 429 en la página de resultados; no se intentó saltar el bloqueo"
+          "status": "ok",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+          "offersReviewed": 95,
+          "offersAdded": 11,
+          "note": "Todas las keywords en Zurich, Winterthur y remoto Suiza (f_WT=2), 2 páginas; 35 de 252 peticiones dieron 429 y quedaron sin revisar."
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/api/jobsLight",
-          "offersReviewed": 176,
+          "offersReviewed": 183,
           "offersAdded": 0,
-          "note": "Listado completo revisado, filtrado por zona/remoto y fecha >= 2026-12-08"
+          "note": "Listado completo de la API JSON, filtrado por distancia a Zürich/Winterthur y remoto."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/?q=frontend",
-          "offersReviewed": 20,
-          "offersAdded": 0,
-          "note": "Solo una búsqueda genérica (q=frontend, 110 resultados, pág. 1); el resto de keywords no se recorrió en esta ejecución"
+          "url": "https://www.jobscout24.ch/de/jobs/?term=<keyword>&location=Zürich|Winterthur",
+          "offersReviewed": 85,
+          "offersAdded": 16,
+          "note": "Todas las keywords, Zürich y Winterthur."
         },
         "wearedevelopers.com": {
-          "status": "blocked",
+          "status": "error",
           "url": "https://www.wearedevelopers.com/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a ?country=US, listado dinámico sin filtro por Suiza accesible; no revisado"
+          "note": "https://www.wearedevelopers.com/en/jobs/search?query=frontend&location=Zurich respondió 410; /en/jobs y /jobs respondieron 302 (redirección sin resultados legibles)."
         },
         "join.com": {
           "status": "error",
-          "url": "https://join.com/companies/liip",
+          "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "join.com/companies/liip devolvió 404; sin buscador público; no se hicieron búsquedas site:join.com en esta ejecución"
+          "note": "No se hizo el descubrimiento de empresas con WebSearch (herramienta no disponible en esta sesión). Solo se abrieron las páginas de Pareto Labs y Benetics (sin ofertas de dev/QA)."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
-          "url": "https://jobs.ashbyhq.com/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No se hicieron las búsquedas WebSearch por plataforma en esta ejecución"
+          "note": "No se hicieron las búsquedas por plataforma (WebSearch no disponible en esta sesión)."
         }
       },
       "companies": {
         "Art of Work Personalberatung AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Art&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Art%20of%20Work%20Personalberatung%20AG&sort-by=date",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Rockstar Recruiting AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Rockstar&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Rockstar%20Recruiting%20AG&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Experis (ManpowerGroup)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Experis&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Experis%20%28ManpowerGroup%29&sort-by=date",
           "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "offersAdded": 2,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Digitec Galaxus AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Digitec&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Digitec%20Galaxus%20AG&sort-by=date",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Pareto Labs": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Pareto&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://join.com/companies/paretolabs",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Página de empresa en join.com abierta; solo ofertas de IA/ventas/prácticas no dev web."
         },
         "Andeo AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Andeo&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Andeo%20AG&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "ELCA Informatique SA": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=ELCA&location=Zürich",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=ELCA%20Informatique%20SA&sort-by=date",
+          "offersReviewed": 2,
+          "offersAdded": 1,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Prime21": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Prime21&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Prime21&sort-by=date",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Impact Recruitment": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Impact&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Impact%20Recruitment&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         }
       }
     },
@@ -123,215 +123,215 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=...&location=...&sort-by=date",
-          "offersReviewed": 491,
-          "offersAdded": 0,
-          "note": "Todas las keywords x 9 lugares (Zürich, Winterthur, Zug, Baden, Schaffhausen, Frauenfeld, Rapperswil-Jona, Uster, Remote), páginas 1-2; filtrado por zona/fecha/relevancia"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=<keyword>&location=Zürich|Winterthur&sort-by=date",
+          "offersReviewed": 89,
+          "offersAdded": 2,
+          "note": "Todas las keywords, Zürich y Winterthur, páginas 1-3."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "HTTP 429 en la página de resultados; no se intentó saltar el bloqueo"
+          "status": "ok",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+          "offersReviewed": 175,
+          "offersAdded": 25,
+          "note": "Todas las keywords en Zurich, Winterthur y remoto Suiza (f_WT=2), 2 páginas; 35 de 252 peticiones dieron 429 y quedaron sin revisar."
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/api/jobsLight",
-          "offersReviewed": 176,
-          "offersAdded": 0,
-          "note": "Listado completo revisado, filtrado por zona/remoto y fecha >= 2026-12-08"
+          "offersReviewed": 183,
+          "offersAdded": 4,
+          "note": "Listado completo de la API JSON, filtrado por distancia a Zürich/Winterthur y remoto."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/?q=frontend",
-          "offersReviewed": 20,
-          "offersAdded": 0,
-          "note": "Solo una búsqueda genérica (q=frontend, 110 resultados, pág. 1); el resto de keywords no se recorrió en esta ejecución"
+          "url": "https://www.jobscout24.ch/de/jobs/?term=<keyword>&location=Zürich|Winterthur",
+          "offersReviewed": 105,
+          "offersAdded": 35,
+          "note": "Todas las keywords, Zürich y Winterthur."
         },
         "wearedevelopers.com": {
-          "status": "blocked",
+          "status": "error",
           "url": "https://www.wearedevelopers.com/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a ?country=US, listado dinámico sin filtro por Suiza accesible; no revisado"
+          "note": "https://www.wearedevelopers.com/en/jobs/search?query=frontend&location=Zurich respondió 410; /en/jobs y /jobs respondieron 302 (redirección sin resultados legibles)."
         },
         "join.com": {
           "status": "error",
-          "url": "https://join.com/companies/liip",
+          "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "join.com/companies/liip devolvió 404; sin buscador público; no se hicieron búsquedas site:join.com en esta ejecución"
+          "note": "No se hizo el descubrimiento de empresas con WebSearch (herramienta no disponible en esta sesión). Solo se abrieron las páginas de Pareto Labs y Benetics (sin ofertas de dev/QA)."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
-          "url": "https://jobs.ashbyhq.com/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No se hicieron las búsquedas WebSearch por plataforma en esta ejecución"
+          "note": "No se hicieron las búsquedas por plataforma (WebSearch no disponible en esta sesión)."
         }
       },
       "companies": {
         "Liip": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Liip&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Liip&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Unic": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Unic&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Unic&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Merkle Schweiz": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Merkle&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Merkle%20Schweiz&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Zühlke": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zühlke&location=Zürich",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Z%C3%BChlke&sort-by=date",
+          "offersReviewed": 14,
+          "offersAdded": 1,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "AdNovum": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=AdNovum&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=AdNovum&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Netcetera": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Netcetera&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Netcetera&sort-by=date",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Ergon Informatik": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ergon&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ergon%20Informatik&sort-by=date",
           "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "offersAdded": 1,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Swisscom": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swisscom&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swisscom&sort-by=date",
           "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "offersAdded": 1,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "SBB": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SBB&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=SBB&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "On": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=On&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=On&sort-by=date",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Beekeeper": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Beekeeper&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Beekeeper&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Scandit": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Scandit&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Scandit&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Smallpdf": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Smallpdf&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Smallpdf&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Yokoy": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Yokoy&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Yokoy&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Sherpany": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Sherpany&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Sherpany&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "SMG Swiss Marketplace Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SMG&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=SMG%20Swiss%20Marketplace%20Group&sort-by=date",
+          "offersReviewed": 6,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Ringier": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ringier&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ringier&sort-by=date",
+          "offersReviewed": 6,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "TX Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=TX&location=Zürich",
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=TX%20Group&sort-by=date",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Migros-Genossenschafts-Bund (IT)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Migros-Genossenschafts-Bund&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Migros-Genossenschafts-Bund%20%28IT%29&sort-by=date",
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Zurich Insurance": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zurich&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zurich%20Insurance&sort-by=date",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Swiss Re": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swiss&location=Zürich",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swiss%20Re&sort-by=date",
+          "offersReviewed": 2,
+          "offersAdded": 1,
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "UBS": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=UBS&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=UBS&sort-by=date",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Revisado vía búsqueda por empresa en jobs.ch; no se abrió su web propia de empleo."
         },
         "Benetics AI": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Benetics&location=Zürich",
-          "offersReviewed": 0,
+          "url": "https://join.com/companies/benetics",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Revisadas solo sus ofertas visibles en jobs.ch (búsqueda por nombre); no se abrió su web de empleo propia"
+          "note": "Página de empresa en join.com abierta; solo ofertas de IA/ventas/prácticas no dev web."
         }
       }
     },
@@ -339,52 +339,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=...&location=...&sort-by=date",
-          "offersReviewed": 491,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=<keyword>&location=Zürich|Winterthur&sort-by=date",
+          "offersReviewed": 82,
           "offersAdded": 0,
-          "note": "Todas las keywords x 9 lugares (Zürich, Winterthur, Zug, Baden, Schaffhausen, Frauenfeld, Rapperswil-Jona, Uster, Remote), páginas 1-2; filtrado por zona/fecha/relevancia"
+          "note": "Todas las keywords, Zürich y Winterthur, páginas 1-3."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+          "offersReviewed": 191,
           "offersAdded": 0,
-          "note": "HTTP 429 en la página de resultados; no se intentó saltar el bloqueo"
+          "note": "Todas las keywords en Zurich, Winterthur y remoto Suiza (f_WT=2), 2 páginas; 35 de 252 peticiones dieron 429 y quedaron sin revisar."
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/api/jobsLight",
-          "offersReviewed": 176,
+          "offersReviewed": 183,
           "offersAdded": 0,
-          "note": "Listado completo revisado, filtrado por zona/remoto y fecha >= 2026-12-08"
+          "note": "Listado completo de la API JSON, filtrado por distancia a Zürich/Winterthur y remoto."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/?q=frontend",
-          "offersReviewed": 20,
-          "offersAdded": 0,
-          "note": "Solo una búsqueda genérica (q=frontend, 110 resultados, pág. 1); el resto de keywords no se recorrió en esta ejecución"
+          "url": "https://www.jobscout24.ch/de/jobs/?term=<keyword>&location=Zürich|Winterthur",
+          "offersReviewed": 126,
+          "offersAdded": 5,
+          "note": "Todas las keywords, Zürich y Winterthur."
         },
         "wearedevelopers.com": {
-          "status": "blocked",
+          "status": "error",
           "url": "https://www.wearedevelopers.com/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a ?country=US, listado dinámico sin filtro por Suiza accesible; no revisado"
+          "note": "https://www.wearedevelopers.com/en/jobs/search?query=frontend&location=Zurich respondió 410; /en/jobs y /jobs respondieron 302 (redirección sin resultados legibles)."
         },
         "join.com": {
           "status": "error",
-          "url": "https://join.com/companies/liip",
+          "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "join.com/companies/liip devolvió 404; sin buscador público; no se hicieron búsquedas site:join.com en esta ejecución"
+          "note": "No se hizo el descubrimiento de empresas con WebSearch (herramienta no disponible en esta sesión). Solo se abrieron las páginas de Pareto Labs y Benetics (sin ofertas de dev/QA)."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
-          "url": "https://jobs.ashbyhq.com/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No se hicieron las búsquedas WebSearch por plataforma en esta ejecución"
+          "note": "No se hicieron las búsquedas por plataforma (WebSearch no disponible en esta sesión)."
         }
       },
       "companies": {}
@@ -393,52 +393,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=...&location=...&sort-by=date",
-          "offersReviewed": 491,
-          "offersAdded": 0,
-          "note": "Todas las keywords x 9 lugares (Zürich, Winterthur, Zug, Baden, Schaffhausen, Frauenfeld, Rapperswil-Jona, Uster, Remote), páginas 1-2; filtrado por zona/fecha/relevancia"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=<keyword>&location=Zürich|Winterthur&sort-by=date",
+          "offersReviewed": 85,
+          "offersAdded": 2,
+          "note": "Todas las keywords, Zürich y Winterthur, páginas 1-3."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "HTTP 429 en la página de resultados; no se intentó saltar el bloqueo"
+          "status": "ok",
+          "url": "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+          "offersReviewed": 202,
+          "offersAdded": 6,
+          "note": "Todas las keywords en Zurich, Winterthur y remoto Suiza (f_WT=2), 2 páginas; 35 de 252 peticiones dieron 429 y quedaron sin revisar."
         },
         "swissdevjobs.ch": {
           "status": "ok",
           "url": "https://swissdevjobs.ch/api/jobsLight",
-          "offersReviewed": 176,
-          "offersAdded": 0,
-          "note": "Listado completo revisado, filtrado por zona/remoto y fecha >= 2026-12-08"
+          "offersReviewed": 183,
+          "offersAdded": 2,
+          "note": "Listado completo de la API JSON, filtrado por distancia a Zürich/Winterthur y remoto."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/?q=frontend",
-          "offersReviewed": 20,
-          "offersAdded": 0,
-          "note": "Solo una búsqueda genérica (q=frontend, 110 resultados, pág. 1); el resto de keywords no se recorrió en esta ejecución"
+          "url": "https://www.jobscout24.ch/de/jobs/?term=<keyword>&location=Zürich|Winterthur",
+          "offersReviewed": 162,
+          "offersAdded": 24,
+          "note": "Todas las keywords, Zürich y Winterthur."
         },
         "wearedevelopers.com": {
-          "status": "blocked",
+          "status": "error",
           "url": "https://www.wearedevelopers.com/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a ?country=US, listado dinámico sin filtro por Suiza accesible; no revisado"
+          "note": "https://www.wearedevelopers.com/en/jobs/search?query=frontend&location=Zurich respondió 410; /en/jobs y /jobs respondieron 302 (redirección sin resultados legibles)."
         },
         "join.com": {
           "status": "error",
-          "url": "https://join.com/companies/liip",
+          "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "join.com/companies/liip devolvió 404; sin buscador público; no se hicieron búsquedas site:join.com en esta ejecución"
+          "note": "No se hizo el descubrimiento de empresas con WebSearch (herramienta no disponible en esta sesión). Solo se abrieron las páginas de Pareto Labs y Benetics (sin ofertas de dev/QA)."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "error",
-          "url": "https://jobs.ashbyhq.com/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No se hicieron las búsquedas WebSearch por plataforma en esta ejecución"
+          "note": "No se hicieron las búsquedas por plataforma (WebSearch no disponible en esta sesión)."
         }
       },
       "companies": {}
