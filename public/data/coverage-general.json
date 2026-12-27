@@ -1,254 +1,254 @@
 {
-  "updatedAt": "2026-12-26T07:11:44.859Z",
+  "updatedAt": "2026-12-27T07:07:46.047Z",
   "searches": {
     "hotel": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 30,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Housekeeping&location=Zürich&sort-by=date",
+          "offersReviewed": 13,
           "offersAdded": 0,
-          "note": "Keywords Housekeeping, Zimmermädchen, Room Attendant, Hotelreinigung, Etagenmitarbeiter, Lingerie, Mitarbeiter Wäscherei, Hotelmitarbeiter, Night Cleaner Hotel, Housekeeping Aushilfe (Zürich/Winterthur/Kloten/Opfikon). Todo lo reciente ya guardado; Enzler/CRS Gouvernante viejos (>14 d)."
+          "note": ""
         },
         "gastrojob.ch": {
-          "status": "ok",
-          "url": "https://www.gastrojob.ch/",
+          "status": "error",
+          "url": "https://www.gastrojob.ch/de/jobs?q=Küchenhilfe&location=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Categoría Hauswirtschaft con 0 puestos abiertos; sin filtro de lugar."
+          "note": "404 en esa URL; no probé otra dirección."
         },
         "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/stellenangebote",
+          "status": "error",
+          "url": "https://www.hotelcareer.ch/de/jobs?q=Housekeeping&location=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página de búsqueda devuelve \"Challenge Validation\" / sin listados (anti-bot); no se sortea."
+          "note": "404 en esa URL; no probé otra dirección. La oferta del Placid Hotel ya estaba guardada desde hotelcareer."
         },
         "hoteljob.ch": {
-          "status": "error",
+          "status": "not_found",
           "url": "https://www.hoteljob.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Home solo muestra \"Loading\" (powered by Hotelcareer), sin listados ni patrón de búsqueda legible."
+          "note": "Sin buscador público (solo login de candidato)."
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-z%C3%BCrich",
-          "offersReviewed": 120,
-          "offersAdded": 3,
-          "note": "Housekeeping y Zimmermädchen en Zürich (60 resultados visibles c/u). Añadidas 3 ofertas: 2 de CRS (Gouvernante, Teamleiter Housekeeping) y Arkadia Residenz Hausdienst (residencia, marginal). Mandarin Oriental es Luzern (fuera de zona)."
+          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-zürich",
+          "offersReviewed": 60,
+          "offersAdded": 0,
+          "note": ""
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/z%C3%BCrich/",
-          "offersReviewed": 60,
+          "url": "https://www.jobscout24.ch/de/jobs/housekeeping/zuerich/",
+          "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Housekeeping, Zimmermädchen, Hotelreinigung: resultados irrelevantes (industria, enfermería); sin ofertas de hotel nuevas."
+          "note": "La URL devolvió una lista genérica sin ofertas de housekeeping."
         },
         "myjob.ch": {
           "status": "ok",
           "url": "https://www.myjob.ch/job/suche-housekeeping",
-          "offersReviewed": 30,
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "suche-housekeeping, -zimmermaedchen (0), -hotel, -hauswirtschaft. Ofertas recientes fuera de zona (Luzern, Bürgenstock, Bern, Rapperswil-Jona) o ya guardadas."
+          "note": ""
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/hotel-adler1",
-          "offersReviewed": 4,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch site join.com (Housekeeping/Zimmermädchen Zürich): solo ofertas viejas (2022-2025). Revisadas empresas: hotel-adler1, hirschen-zuerich (sin ofertas), cosmopolitan-apartments (nov 2025), crsms (2024), zurichreinigung (2022)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.expresspersonal.ch/fur-stellensuchende/jobsuche/",
-          "offersReviewed": 255,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Sin ofertas de hotel/housekeeping en Zürich (solo limpieza Olten/Bern)."
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/de?q=Housekeeping&location=Z%C3%BCrich",
-          "offersReviewed": 30,
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Housekeeping solo en Luzern y Duillier; nada de hotel en zona Zürich."
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "ok",
-          "url": "https://www.adecco.com/de-ch",
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a adecco.com/de-ch; buscador /de-ch/job-finden sin listados legibles; sin ofertas de hotel visibles."
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
           "status": "error",
-          "url": "https://www.manpower.ch/de/jobs?q=Housekeeping&l=Z%C3%BCrich",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "manpower.ch/de/jobs -> 404; WebSearch sin ofertas de Manpower Schweiz para housekeeping."
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
           "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/?q=Housekeeping&l=Z%C3%BCrich",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "randstad.ch/de/jobs -> 404; WebSearch: solo limpieza/aeropuerto (no hotel)."
+          "note": "404 en esa URL; no probé otra."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.kellyocg.com/",
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "kellyservices.ch redirige a kellyocg.com, sin sitio ni ofertas de Suiza."
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.albedis.com/recherche-offres-emploi/",
-          "offersReviewed": 0,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "interiman.ch redirige a albedis.com; ofertas recientes solo en Vaud/Ginebra, sin hotel."
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
-          "status": "blocked",
-          "url": "https://persona-ch.onlyfy.jobs/",
+          "status": "error",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "persona.ch -> persona-ch.jobbase.io -> onlyfy.jobs (redirect cross-host, listado no cargable); sin ofertas de hotel visibles."
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://ch.gigroup.com/job-offers/",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de hotel/housekeeping en Zürich (solo Visp)."
+          "note": "La página no mostraba ofertas."
         },
         "Baur au Lac": {
-          "status": "ok",
-          "url": "https://career.hkeag.ch/Jobs/2?lang=eng&ContentOnly=",
-          "offersReviewed": 6,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "6 vacantes (bar, ventas, cocina, servicio); ninguna housekeeping."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "The Dolder Grand": {
-          "status": "ok",
-          "url": "https://career.dolderhotelag.com/en/open-positions/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página de puestos sin listado en la captura (cargado dinámico); fechas de anuncios Housekeeping vistos en buscadores no verificables (404 en jobs.ch)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "The Living Circle (Storchen, Widder, Alex Lake Zürich)": {
-          "status": "ok",
-          "url": "https://ch.indeed.com/cmp/The-Living-Circle",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: solo anuncios Room Attendant/Etagen Portier de 2025; sin oferta reciente verificable."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Park Hyatt Zürich": {
-          "status": "ok",
-          "url": "https://jobup.ch/en/jobs/detail/56b5e3b0-a7c9-4eb3-8ce3-d5f90e79bf3e",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: solo Rooms Division Manager (2025); sin housekeeping actual."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Zürich Marriott Hotel": {
-          "status": "ok",
-          "url": "https://careers.marriott.com/jobs?location=Zurich&keywords=housekeeping",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Filtro Zürich no cargable; anuncios Hotel Cleanliness Expert/Supervisor encontrados por buscador sin fecha reciente verificable (404/410)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Hilton Zurich Airport": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/0f48f059-a447-4074-8095-aa3a99a1f628",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: sin oferta propia; Enzler Opfikon (ene 2026) demasiado antigua."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Radisson Blu Hotel Zurich Airport": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/38cc73ce-badd-43be-8061-9fced38125df/",
-          "offersReviewed": 3,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Housekeeping Attendant Kloten sin fecha verificable; Küchenaushilfe/Public Area Cleaner ya guardada."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Mövenpick Hotel Zürich-Regensdorf": {
-          "status": "ok",
-          "url": "https://www.hogapage.de/jobs/firma/revo-hospitality-group/movenpick-hotel-zurich-regensdorf",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: sin housekeeping (0 anuncios en hogapage)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Swissôtel Zürich": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/e022f440-2c16-413e-b53b-deb4536c6d5d",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: sin oferta de Swissôtel Zürich."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Sheraton Zürich Hotel": {
-          "status": "ok",
-          "url": "https://careers.marriott.com/fr/brands/sheraton-hotel/jobs/page/72",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: sin oferta en Zürich para Sheraton."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Atlantis by Giardino": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch sin resultados de Atlantis by Giardino; sin página de empleo localizada."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "25hours Hotels Zürich": {
-          "status": "ok",
-          "url": "https://careers.accor.com/global/en/posts/housekeeping-jobs",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Solo Front Office en Accor; sin housekeeping."
-        },
-        "Motel One Zürich": {
-          "status": "ok",
-          "url": "https://jobs.motel-one.com/en/locations/zurich",
-          "offersReviewed": 2,
-          "offersAdded": 0,
-          "note": "Etagengouvernante/Housekeeping Assistant ya guardada (12-12); Front Office no aplica."
-        },
-        "Accor Schweiz (Novotel, ibis, Pullman)": {
-          "status": "ok",
-          "url": "https://careers.accor.com/global/en/posts/housekeeping-jobs",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "Sin housekeeping en Zürich (solo front office/night audit; Mama Shelter Housekeeping Manager sin fecha)."
-        },
-        "Sorell Hotels (ZFV)": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/87c12782-fb0b-4113-98bf-670d6bcc23bc",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "WebSearch: ofertas Hauswirtschaft de ZFV de 2025/oct 2026 (Seidenhof) fuera de maxAgeDays; myjob ZFV Zürich 09-12 ya vencida."
-        },
-        "B2 Boutique Hotel + Spa": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: sin página de empleo localizada (b2hotel.ch)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "Motel One Zürich": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "Accor Schweiz (Novotel, ibis, Pullman)": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "Sorell Hotels (ZFV)": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "B2 Boutique Hotel + Spa": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Park Hotel Winterthur": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/66a4e0b3-9e71-4c1a-9991-cff56653978a",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: Housekeeping Assistant de ago 2025 (caducada); sin oferta reciente."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Radisson Hotel Zurich Airport (The Circle)": {
-          "status": "ok",
-          "url": "https://www.jobup.ch/en/jobs/detail/58db63fc-bfcc-47cb-8376-1170e81f5fac/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch: The Circle es Hyatt; sin housekeeping Radisson reciente; Hyatt laundry sin fecha."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       }
     },
@@ -257,263 +257,263 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Küchenhilfe&location=Zürich&sort-by=date",
-          "offersReviewed": 90,
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Keywords revisados: Küchenhilfe, Küchenmitarbeiter, Hilfskoch, Abwasch, Plongeur, Kitchen Porter, Dishwasher, Küchenaushilfe, Office-Mitarbeiter, Mitarbeiter Gastronomie (Zürich) y Küchenhilfe (Winterthur). Todo ya guardado, fuera de plazo o fuera de zona (Küsnacht 10.12 = 16 días)."
+          "note": ""
         },
         "gastrojob.ch": {
           "status": "error",
-          "url": "https://www.gastrojob.ch/stellen",
+          "url": "https://www.gastrojob.ch/de/jobs?q=Küchenhilfe&location=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "La página /stellen y la portada devuelven \"0 Stellen gefunden\" (listado dinámico sin contenido)."
+          "note": "404 en esa URL; no probé otra dirección."
         },
         "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/küchenhilfe",
+          "status": "error",
+          "url": "https://www.hotelcareer.ch/de/jobs?q=Housekeeping&location=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página de resultados devuelve \"Challenge Validation\" (anti-bot); portada sin ofertas de cocina."
+          "note": "404; ver hotel."
         },
         "hoteljob.ch": {
-          "status": "error",
-          "url": "https://www.hoteljob.ch",
+          "status": "not_found",
+          "url": "https://www.hoteljob.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Portada solo muestra \"Loading\"; sin listado ni patrón de búsqueda accesible."
+          "note": "Sin buscador público."
         },
         "linkedin.com/jobs": {
-          "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/k%C3%BCchenhilfe-stellen-z%C3%BCrich",
-          "offersReviewed": 60,
+          "status": "blocked",
+          "url": "https://ch.linkedin.com/jobs/küchenhilfe-stellen-zürich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "60 resultados públicos revisados; los de zona y plazo (DoN Hilfskoch, Coop, Baur au Lac, Mandarin) ya guardados; resto cocineros/aprendices, fuera de plazo o zona."
+          "note": "HTTP 429 Too Many Requests."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/küchenhilfe/zürich/",
-          "offersReviewed": 40,
+          "url": "https://www.jobscout24.ch/de/jobs/kuechenhilfe/zuerich/",
+          "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Páginas küchenhilfe y hilfskoch (pág. 1): resultados irrelevantes (Universal-Job, KPMG...), sin ofertas de cocina."
+          "note": "Lista genérica sin ofertas de cocina."
         },
         "myjob.ch": {
           "status": "ok",
           "url": "https://www.myjob.ch/job/suche-küchenhilfe",
-          "offersReviewed": 50,
+          "offersReviewed": 8,
           "offersAdded": 1,
-          "note": "Revisados küchenhilfe (2 págs.), abwasch, hilfskoch, küche. Añadida ZFV Betriebstournant:e (Zürich)."
+          "note": ""
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/hiltl",
-          "offersReviewed": 8,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Búsqueda WebSearch site:join.com sin resultados nuevos; empresa revisada: Hiltl (Allrounder ya guardada)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Migros": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Migros%20K%C3%BCche&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch; ofertas Migros ya guardadas/otros portales."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Coop": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Coop%20Restaurant&location=Zürich&sort-by=date",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Mitarbeiter:in Gastronomie Volketswil ya guardada; resto cocineros (Köchin/Koch) fuera de perfil."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "SV Group": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SV%20Schweiz%20Abw%C3%A4scher&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch sin resultados; WebSearch solo mostró anuncios antiguos de SV (Abwäscher) sin fecha fiable; Coople SV listados ya guardados."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Compass Group": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Compass%20Eurest%20K%C3%BCche&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "ZFV-Unternehmungen": {
-          "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-abwasch",
-          "offersReviewed": 12,
-          "offersAdded": 1,
-          "note": "Office-Mitarbeiter:in Zürich ya guardada; añadida Betriebstournant:e Zürich; Küchenchef:in fuera de perfil."
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.expresspersonal.ch/de/jobs?q=K%C3%BCche",
-          "offersReviewed": 0,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Sin ofertas de cocina (solo construcción, industria, oficina...)."
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs?q=Abwasch&l=Z%C3%BCrich",
-          "offersReviewed": 30,
-          "offersAdded": 1,
-          "note": "Búsquedas Küche, Abwasch, Office, Winterthur. Añadida Spülküche Langnau am Albis; Baden/Rapperswil/montaña fuera de zona; Coople ya guardadas previamente."
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
+          "offersAdded": 0,
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "ok",
-          "url": "https://www.adecco.com/de-ch/stellen/hotel-gastgewerbe",
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página de categoría sin listados de cocina para la zona."
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
           "status": "error",
-          "url": "https://www.manpower.ch/de/jobs?q=Küche&l=Zürich",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "manpower.ch/de/jobs devolvió 404; WebSearch sin ofertas Küchenhilfe de Manpower (solo Küchenchef sin fecha)."
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
-          "status": "ok",
-          "url": "https://www.randstad.ch/jobs/q-k%C3%BCchenhilfe/l-z%C3%BCrich/",
+          "status": "error",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "0 resultados."
+          "note": "404 en esa URL; no probé otra."
         },
         "Kelly Services": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services%20K%C3%BCche&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de cocina en jobs.ch (búsqueda combinada de agencias sin resultados)."
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service%20Interiman%20Gi%20Group%20K%C3%BCche&location=Zürich&sort-by=date",
-          "offersReviewed": 0,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch."
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service%20Interiman%20Gi%20Group%20K%C3%BCche&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch."
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service%20Interiman%20Gi%20Group%20K%C3%BCche&location=Zürich&sort-by=date",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch."
+          "note": "La página no mostraba ofertas."
         },
         "Eurest (Compass Group)": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Compass%20Eurest%20K%C3%BCche&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Gate Gourmet": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gate%20Gourmet&location=Zürich&sort-by=date",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Servicetechniker y First Catering Junior Sous Chef (no encaja)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "SSP Schweiz (Flughafen Zürich / Bahnhöfe)": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Select%20Service%20Partner&location=Zürich&sort-by=date",
-          "offersReviewed": 6,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Lehrstelle y Junior Schichtleiter/Unit Manager; sin puestos de ayudante."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Candrian Catering (Zürich HB)": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Candrian&location=Zürich&sort-by=date",
-          "offersReviewed": 15,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Hilfskoch Brasserie Süd ya guardado; Chef de Partie fuera de perfil."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Confiserie Sprüngli": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Spr%C3%BCngli&location=Zürich&sort-by=date",
-          "offersReviewed": 9,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo producción/pastelería cualificada y café; nada de ayudante de cocina."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Hiltl": {
           "status": "ok",
-          "url": "https://join.com/companies/hiltl",
-          "offersReviewed": 5,
+          "url": "https://ch.linkedin.com/jobs/housekeeping-stellen-zürich",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Allrounder:in ya guardada; Koch Produktion y otras no encajan/fecha no disponible."
+          "note": "Reinigungskraft de hace 3 semanas; Allrounder ya guardada."
         },
         "Bindella": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Bindella&location=Zürich&sort-by=date",
-          "offersReviewed": 6,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Chef de Partie (cocinero), sin ayudante."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Tibits": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Tibits&location=Zürich&sort-by=date",
-          "offersReviewed": 7,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Produktionsmitarbeiter:in Küche 80% ya guardada; Küchenhilfe 80% befristet es en Luzern (fuera de zona)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Mövenpick Restaurants": {
-          "status": "not_found",
-          "url": "https://www.moevenpick.com/de/jobs",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo propia verificable (registro previo not_found); sin resultados en portales."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Universitätsspital Zürich": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Universit%C3%A4tsspital%20Z%C3%BCrich%20Gastronomie&location=Zürich&sort-by=date",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Mitarbeiter:in Gastronomie 60% ya guardada; resto enfermería."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Stadtspital Zürich": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Stadtspital&location=Zürich&sort-by=date",
-          "offersReviewed": 6,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Diätkoch y Pâtissier (cualificados), sin ayudante."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Kantonsspital Winterthur": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kantonsspital%20Winterthur%20K%C3%BCche&location=Winterthur&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin resultados en jobs.ch; en LinkedIn solo Stv. Leiter Küche."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "The Thai Take Away & Catering": {
-          "status": "not_found",
-          "url": "https://www.thai-takeaway.ch",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin página de empleo (registro previo not_found); sin ofertas en portales."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Baur au Lac": {
-          "status": "ok",
-          "url": "https://career.hkeag.ch/Jobs/2?lang=eng&ContentOnly=",
-          "offersReviewed": 1,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Commis de Cuisine Breakfast (ya guardada)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "The Dolder Grand": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Dolder&location=Zürich&sort-by=date",
-          "offersReviewed": 1,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo IT System Engineer; sin cocina."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       }
     },
@@ -521,215 +521,215 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugsmitarbeiter&location=Zürich&sort-by=date",
-          "offersReviewed": 30,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugshelfer&location=Zürich&sort-by=date",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Keywords Umzug, Umzugsmitarbeiter, Zügelmann, Möbelträger, Möbelmonteur, Transporthelfer (Zürich) y Umzugshelfer (Winterthur). Welti-Furrer Aushilfe Umzug/Chauffeur C/E fechados 01.12 (>21 días): descartados; Möbelmonteur Wohnbedarf y Logistiker auf Abruf ya guardados."
+          "note": ""
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/umzugsmitarbeiter-stellen-zürich",
+          "url": "https://ch.linkedin.com/jobs/umzugshelfer-stellen-zürich",
           "offersReviewed": 60,
           "offersAdded": 0,
-          "note": "Solo vista pública (redirección a ch.linkedin.com). Sin ofertas de mudanza nuevas; Einrichtungsmonteur Welti-Furrer ya guardado."
+          "note": ""
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzugsmitarbeiter/zürich/",
-          "offersReviewed": 60,
+          "url": "https://www.jobscout24.ch/de/jobs/umzug/zuerich/",
+          "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Búsquedas umzug, umzugsmitarbeiter, möbelpacker, zügelmann: solo resultados irrelevantes (Universal-Job almacén/industria)."
+          "note": "Lista genérica sin ofertas de mudanza."
         },
         "myjob.ch": {
           "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-umzugsmitarbeiter",
-          "offersReviewed": 15,
+          "url": "https://www.myjob.ch/job/suche-umzug",
+          "offersReviewed": 10,
           "offersAdded": 0,
-          "note": "suche-umzug, -umzugsmitarbeiter, -möbelpacker, -zügelmann. Adecco/Welti-Furrer Aushilfe (03-04.12, >21 días; Windisch fuera de zona); Möbelpacker Universal-Job Frauenfeld ya guardado."
+          "note": "Ninguna en zona/fecha."
         },
         "ch.indeed.com": {
-          "status": "blocked",
-          "url": "https://ch.indeed.com/jobs?q=Umzugshelfer&l=Zürich&fromage=14",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 403 Forbidden. Vía WebSearch aparecen Swiss Transporte GmbH, Jost Transport AG y Seiler Transport Zürich AG en Indeed sin fechas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://www.google.com/search?q=site:join.com+Umzug+Zürich",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com Umzug Zürich / Umzugsmitarbeiter: sin empresas de mudanza en join.com."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Welti-Furrer AG": {
           "status": "ok",
-          "url": "https://www.welti-furrer.ch/karriere",
-          "offersReviewed": 8,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Umzugshelfer&location=Zürich&sort-by=date",
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Página sin listado visible (dinámica). Vía jobs.ch/myjob: Aushilfe Umzugsmitarbeiter, Chauffeur C/E (01.12, >21 días, descartados), Logistiker auf Abruf y Einrichtungsmonteur ya guardados."
+          "note": "Aushilfe Umzug de hace 4 semanas (fuera de plazo); otras ya guardadas."
         },
         "Jost Transport AG": {
           "status": "error",
-          "url": "https://www.jobs.ch/de/stellenangebote/detail/9d8c7b49-3bd1-4d44-9f57-be068ee4b414/",
-          "offersReviewed": 1,
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin web de empleo localizada por WebSearch; solo jobs.ch (Umzugsfachmann Ebmatingen de hace 2 años) e Indeed (>30 días, indeed 403)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Kummer Transporte": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch \"Kummer Transporte ... Stellen\" sin página de empleo ni ofertas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Brägger & Thomann AG": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch \"Brägger & Thomann AG ... Stellen\" sin página de empleo ni ofertas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Bischof Umzüge und Transporte AG": {
-          "status": "ok",
-          "url": "https://www.bischof-umzuege.ch/1316176579.html",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Zügelaushilfen auf Abruf y Zügelmann/Chauffeur Kat. C (Winterthur) sin fecha de publicación: no añadidas por regla de fecha."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Kaufmann Umzüge GmbH": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch \"Kaufmann Umzüge GmbH ... Stellen\" sin página de empleo ni ofertas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Swiss Transporte GmbH": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch sin web ni página de empleo propia; solo mención en Indeed (403) sin fechas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "ALUSHI AG": {
-          "status": "not_found",
+          "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch \"ALUSHI AG ... Stellen\" sin página de empleo ni ofertas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Weiss Reinigung und Umzug GmbH": {
-          "status": "ok",
-          "url": "https://weiss-reinigung.ch/jobs/",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Möbelfahrer/Möbelträger y Umzugsberater sin fecha: no añadidas por regla de fecha."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Bellini Personal AG": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Universal-Job AG": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales (jobscout24/myjob/WebSearch); sin ofertas de mudanza nuevas válidas (Universal-Job Möbelpacker Frauenfeld ya guardado)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Workmanagement AG": {
-          "status": "ok",
-          "url": "https://www.workmanagement.ch/jobs",
-          "offersReviewed": 24,
-          "offersAdded": 0,
-          "note": "Listado sin fechas; Belader Abfallsammlung y Lastwagen-Chauffeur ya guardados. Resto logística/almacén fuera de zona o sin relación."
-        },
-        "New Work Human Resources": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "New Work Human Resources": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Benoha Umzug GmbH (Stäfa)": {
           "status": "error",
-          "url": "https://www.jobscout24.ch/en/company/benoha-umzug-gmbh/51019/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Página de empresa en jobscout24 devuelve listado genérico irrelevante; sin web propia localizada. Vía WebSearch hay Umzugsmitarbeiter y Teamleiter en jobscout24 sin fecha verificable."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Joker Personal AG": {
           "status": "error",
-          "url": "https://www.joker-personal.ch/",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Host www.joker-personal.ch no resuelve (fuera de red permitida). Vía WebSearch solo ofertas de 2025/ene 2026 en jobup."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
-          "offersReviewed": 0,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs?query=Umzug",
-          "offersReviewed": 20,
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Sin ofertas de mudanza (Möbelmontage ya guardado)."
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "ok",
-          "url": "https://www.adecco.com/de-ch",
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Buscador carga dinámico; vía myjob: Aushilfe Umzugsmitarbeiter Windisch 04.12 (fuera de zona y >21 días)."
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
           "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "https://www.manpower.ch/de/jobs devolvió 404; oferta ya guardada de Rüschlikon."
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
           "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "https://www.randstad.ch/de/jobs/ y /jobs/s-umzug/ devolvieron 404."
+          "note": "404 en esa URL; no probé otra."
         },
         "Kelly Services": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
-          "offersReviewed": 0,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "status": "error",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/umzug/zürich/",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía portales y WebSearch; sin ofertas de mudanza nuevas."
+          "note": "La página no mostraba ofertas."
         }
       }
     },
@@ -737,173 +737,173 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Fahrzeugaufbereiter&location=Zürich&sort-by=date",
-          "offersReviewed": 120,
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Garage%20Mitarbeiter&location=Zürich&sort-by=date",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "Keywords buscadas: Hilfsmechaniker, Pneumonteur, Reifenmonteur, Fahrzeugaufbereiter, Fahrzeugpfleger, Automobil-Mechatroniker, Carrosseriespengler, Autolackierer, Werkstattmitarbeiter, Autowäscher, Car Cleaner, Garagenmitarbeiter, Waschanlage, Mitarbeiter Pneuservice (Zürich), Garage/Automechaniker/Pneu/Fahrzeugaufbereiter temporär (Winterthur); solo página 1. Ninguna oferta nueva: lo reciente ya estaba guardado; las demás tienen más de 14 días o son Lehrstelle (aprendizaje) o están fuera de zona."
+          "note": ""
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/automechaniker-stellen-z%C3%BCrich",
-          "offersReviewed": 200,
-          "offersAdded": 0,
-          "note": "Vía ch.linkedin.com (301 desde www): Pneumonteur, Fahrzeugaufbereiter, Reifenmonteur, Automechaniker en Zürich; Werkstattmitarbeiter dio 429. Todo lo reciente en zona ya estaba guardado; resto con >14 días o fuera de zona."
+          "url": "https://ch.linkedin.com/jobs/garage-mitarbeiter-stellen-zürich",
+          "offersReviewed": 60,
+          "offersAdded": 6,
+          "note": ""
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/automobil-mechatroniker/zürich/",
-          "offersReviewed": 40,
+          "url": "https://www.jobscout24.ch/de/jobs/automechaniker/zuerich/",
+          "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Páginas de búsqueda (Fahrzeugaufbereiter, Automobil-Mechatroniker, Reifenmonteur en Zürich) devuelven listados genéricos sin ofertas de coches; nada nuevo."
+          "note": "Lista genérica."
         },
         "myjob.ch": {
           "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-fahrzeugaufbereiter",
-          "offersReviewed": 60,
+          "url": "https://www.myjob.ch/job/suche-garage",
+          "offersReviewed": 10,
           "offersAdded": 0,
-          "note": "Buscadas: fahrzeugaufbereiter, pneumonteur, hilfsmechaniker (0), werkstatthelfer (0), automobil-mechatroniker, carrosserie, reifenmonteur. Fechas revisadas: lo reciente en zona (Binelli Adliswil 24/26-12) ya estaba guardado; Adecco Zürich/Schlieren/Winterthur 04-08.12 con >14 días; Zug/Aargau/Bern fuera de zona."
+          "note": ""
         },
         "ch.indeed.com": {
-          "status": "blocked",
-          "url": "https://ch.indeed.com/jobs?q=Fahrzeugaufbereiter&l=Zürich&fromage=14",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 403 Forbidden al abrir la búsqueda; no se intenta saltar el bloqueo."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/spoeri",
-          "offersReviewed": 6,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "No hay buscador; WebSearch descubrió empresas: Martin Spöri Autowerkstatt (sin ofertas), Moto Center Winterthur (moto, ya guardada), Joker Personal (archivada), Carvolution (Bannwil, fuera de zona), two.jobs/Toggenburger (camiones, sin fecha reciente fiable). Nada nuevo."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "AMAG": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=AMAG&location=Zürich&sort-by=date",
-          "offersReviewed": 30,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Revisado vía jobs.ch/myjob/LinkedIn (sin careersUrl): las recientes ya guardadas; resto Lehrstellen o >14 días o fuera de zona (Cham, Buchrain, Wettingen)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Emil Frey": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Emil%20Frey&location=Zürich&sort-by=date",
-          "offersReviewed": 13,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "emilfrey.ch/de/jobs dio 404; revisado vía jobs.ch/LinkedIn. Recientes ya guardadas; Samstagern/Au/Zürich Mechatroniker con 2 semanas o más."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Euromaster Schweiz": {
           "status": "error",
-          "url": "https://www.euromaster.ch/de/karriere",
-          "offersReviewed": 1,
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "euromaster.ch/de/karriere dio 404. Vía jobs.ch solo Mechaniker Dietlikon \"letzten Monat\" (>14 días); myjob: Reifenmonteur LKW Pratteln fuera de zona."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Pneu Egger": {
           "status": "error",
-          "url": "https://www.pneu-egger.ch/jobs",
-          "offersReviewed": 4,
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "pneu-egger.ch/jobs redirige (301) a bestdrive.ch/jobs, que dio 404. Vía jobs.ch (BestDrive, antes Pneu Egger): Reifenpraktiker Wallisellen ya guardada; el resto Lehrstellen EBA o Automobil-Fachmann >14 días."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Sixt Schweiz": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/firmen/d16c437f-02b8-44ef-a651-597a9b7ea08e-sixt-rent-a-car-ag/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "sixt.ch/jobs dio 403; perfil de Sixt en jobs.ch: 0 ofertas; WebSearch no encontró ofertas actuales (solo un anuncio antiguo de Dietikon en hogapage, 404)."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Europcar Schweiz": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Europcar&location=Zürich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de Europcar en jobs.ch (resultados eran de AMAG); no se halló página de empleo propia."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Hertz Schweiz": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Hertz&location=Zürich&sort-by=date",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Hertz CH es Herold Fahrzeugvermietung (Emil Frey): Fahrzeugaufbereiter Zürich ya guardada; Fleet Controlling no encaja."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Avis Budget Schweiz": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Avis%20Budget&location=Z%C3%BCrich&sort-by=date",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "0 resultados en jobs.ch; no se encontró página de empleo."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Mobility Genossenschaft": {
-          "status": "ok",
-          "url": "https://mobility.ch/ueber-mobility/arbeiten-bei-mobility/jobs",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Las páginas jobs y stellenportal no muestran ofertas en el contenido leído (solo enlaces); sin ofertas visibles."
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Express%20Personal%20Automobil&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 0,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Sin ofertas de coche vía jobs.ch (web propia no abierta)."
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/de/jobs",
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
           "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Listado abierto: sin ofertas de coches/aufbereiter en Zürich (solo cocina y housekeeping en otras zonas)."
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-fahrzeugaufbereiter",
-          "offersReviewed": 12,
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "adecco.com buscador sin contenido; revisado vía myjob/LinkedIn: Fahrzeugaufbereiter Zürich/Schlieren 08.12, Winterthur/Reifenmonteur 04.12 (>14 días); Reifenmonteur Worblaufen/Gümligen fuera de zona; Fahrzeugfolierer Zug fuera de zona."
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
-          "status": "ok",
-          "url": "https://www.myjob.ch/job/suche-reifenmonteur",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "manpower.ch/de/jobs dio 404; jobs.ch sin resultados; las ofertas Reifenpraktiker/-monteur Oerlikon/Altstetten ya estaban guardadas."
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
           "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "randstad.ch/de/jobs/ y /jobs/s-fahrzeug/ dieron 404; jobs.ch \"Randstad Automobil\" sin resultados."
+          "note": "404 en esa URL; no probé otra."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Kelly%20Services&location=Z%C3%BCrich&sort-by=date",
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jobs.ch no muestra ofertas de Kelly de coches; no se abrió web propia."
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Interiman%20Automobil&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 0,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Sin ofertas de coche en jobs.ch."
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Persona%20Service%20Automobil&location=Z%C3%BCrich&sort-by=date",
+          "status": "error",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de coche en jobs.ch."
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Gi%20Group%20Automobil&location=Z%C3%BCrich&sort-by=date",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de coche en jobs.ch."
+          "note": "La página no mostraba ofertas."
         }
       }
     },
@@ -912,95 +912,95 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Lagermitarbeiter&location=Zürich&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 1,
-          "note": "Lagermitarbeiter/Logistiker Zürich, Kommissionierer Winterthur; relevantes de <=7 dias ya guardadas, resto de 14-17 dic (fuera de plazo); myjob.ch (suche-lagermitarbeiter/logistiker/kommissionierer): anadido Hardworker Kommissionierer Spreitenbach"
+          "offersReviewed": 13,
+          "offersAdded": 4,
+          "note": ""
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/lagermitarbeiter-stellen-z%C3%BCrich",
-          "offersReviewed": 60,
-          "offersAdded": 0,
-          "note": "Solo vista publica (60); fechas relativas, nada nuevo en zona y <=7 dias"
+          "url": "https://ch.linkedin.com/jobs/lagermitarbeiter-stellen-zürich",
+          "offersReviewed": 12,
+          "offersAdded": 1,
+          "note": ""
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/lagermitarbeiter/zürich/",
-          "offersReviewed": 40,
-          "offersAdded": 0,
-          "note": "Resultados poco fiables (Universal-Job AG sin lugar ni fecha concreta); nada valido"
-        },
-        "join.com": {
-          "status": "ok",
-          "url": "https://join.com/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com Lagermitarbeiter Zürich sin resultados de join.com; no hay empresas que abrir"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
+        },
+        "join.com": {
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.expresspersonal.ch/fur-stellensuchende/jobsuche/",
-          "offersReviewed": 20,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Sin ofertas de Lager en Zürich; sin fechas"
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/de?q=Lager&location=Zürich",
-          "offersReviewed": 30,
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "30 ofertas, ninguna de almacen en zona"
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "blocked",
-          "url": "https://www.adecco.com/de-ch/job-finden",
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Paginas de busqueda cargan listados dinamicamente: sin ofertas en el contenido (probadas /jobsuche?q=Lager y /job-finden)"
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
           "status": "error",
-          "url": "https://www.manpower.ch/de/jobs?q=Lager&location=Zürich",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "manpower.ch/de/jobs devolvio 404; WebSearch solo dio anuncios antiguos en agregadores"
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
-          "status": "ok",
-          "url": "https://www.randstad.com/jobs/switzerland/s-warehousing-distribution/zurich/",
-          "offersReviewed": 12,
-          "offersAdded": 0,
-          "note": "randstad.ch/de/jobs 404; usada pagina randstad.com Zürich: 12 ofertas, todas del 12-18 dic (fuera de 7 dias)"
-        },
-        "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.kellyservices.ch/ch/de/jobs",
+          "status": "error",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "kellyservices.ch redirige a kellyocg.com sin buscador para Suiza"
+          "note": "404 en esa URL; no probé otra."
+        },
+        "Kelly Services": {
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.albedis.com/de/stellensuche/",
-          "offersReviewed": 8,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "interiman.ch redirige a albedis.com; ofertas recientes sin relacion con Lager"
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
           "status": "error",
-          "url": "https://www.persona.ch/de/stellensuche",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "persona.ch/de/stellensuche 404; WebSearch solo dio ofertas antiguas (2025/abril 2026)"
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
-          "status": "error",
-          "url": "https://ch.gigroup.com/job-offers/",
+          "status": "ok",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "gigroup.ch/de/jobs redirige a ch.gigroup.com; la home no muestra ofertas (solo enlaces por localidad Visp)"
+          "note": "La página no mostraba ofertas."
         }
       }
     },
@@ -1008,124 +1008,124 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Reinigungskraft&location=Zürich&sort-by=date",
-          "offersReviewed": 70,
-          "offersAdded": 3,
-          "note": "Reinigungskraft Zürich, Flugzeugreiniger, Kabinenreinigung Kloten, Reinigung Flughafen, Reinigungsmitarbeiter Winterthur; Flügel & Partner Küsnacht anadida; myjob.ch (suche-reinigungskraft): anadidas Ever Clean Kanton Zürich y Sport- und Freizeitanlagen Dübendorf"
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Reinigungsmitarbeiter&location=Kloten&sort-by=date",
+          "offersReviewed": 1,
+          "offersAdded": 0,
+          "note": ""
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/reinigungskraft-stellen-z%C3%BCrich",
-          "offersReviewed": 25,
-          "offersAdded": 1,
-          "note": "Anadida Arkadia Residenz Hausdienst Zürich; ISS Kabinenreiniger Kloten y Vebego Toilet Water Service (1 semana, fecha no fiable) no anadidas"
+          "url": "https://ch.linkedin.com/jobs/flugzeugreiniger-stellen-zürich",
+          "offersReviewed": 21,
+          "offersAdded": 0,
+          "note": ""
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/reinigungskraft/zürich/",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas de limpieza"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "join.com": {
-          "status": "ok",
-          "url": "https://join.com/companies/cosmopolitan-apartments",
-          "offersReviewed": 3,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Cosmopolitan Apartments AG (Reinigungsfachkraft) aparece en buscador pero sin fecha verificable; no anadida"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Vebego AG": {
-          "status": "ok",
-          "url": "https://www.vebego.ch/de/jobs-und-karriere/offene-stellen-bei-vebego",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Pagina de empleo sin listado visible; en LinkedIn: Toilet Water Service Flughafen (fecha ~1 semana, no anadida)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "ISS Facility Services": {
-          "status": "ok",
-          "url": "https://www.ch.issworld.com/de-ch/karriere/offene-stellen",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Listado dinamico no visible; en LinkedIn: Kabinenreiniger Kloten (1 semana), Hauswart Winterthur/Zürich Oberland (no limpieza)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Gate Group": {
           "status": "error",
-          "url": "https://gategroup.wd3.myworkdayjobs.com/GateGroup_External_Careers",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "gategroup.com/careers enlaza a Workday; Workday redirige a pagina de outage (302). WebSearch: solo Wash & Pack Section Manager, no limpieza"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Swissport": {
-          "status": "blocked",
-          "url": "https://www.swissport.com/en/careers",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Postulaciones online pausadas hasta ~29 dic; careers.swissport.com no respondio (timeout 30s)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Express Personal AG": {
           "status": "ok",
-          "url": "https://www.expresspersonal.ch/fur-stellensuchende/jobsuche/",
-          "offersReviewed": 8,
+          "url": "https://www.expresspersonal.ch/de/jobs",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Reinigung solo en Olten/Bern, ninguna en zona"
+          "note": "Sin fechas; ofertas técnicas, nada de las búsquedas."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/de?q=Reinigung&location=Zürich",
-          "offersReviewed": 30,
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Sin ofertas de limpieza en zona en el listado"
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         },
         "Adecco": {
-          "status": "blocked",
-          "url": "https://www.adecco.com/de-ch/job-finden",
+          "status": "error",
+          "url": "https://www.adecco.com/de-ch/jobs?q=Küchenhilfe&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Listados dinamicos, sin ofertas en el contenido"
+          "note": "404 en esa URL; no probé otra."
         },
         "Manpower": {
           "status": "error",
-          "url": "https://www.manpower.ch/de/jobs",
+          "url": "https://www.manpower.ch/de/jobs?q=Lager&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "404 en manpower.ch/de/jobs"
+          "note": "404 en esa URL; no probé otra."
         },
         "Randstad": {
           "status": "error",
-          "url": "https://www.randstad.ch/de/jobs/",
+          "url": "https://www.randstad.ch/de/jobs/?q=Küche&l=Zürich",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "randstad.ch/de/jobs 404; pagina randstad.com de logistica Zürich revisada sin limpieza"
+          "note": "404 en esa URL; no probé otra."
         },
         "Kelly Services": {
-          "status": "not_found",
-          "url": "https://www.kellyservices.ch/ch/de/jobs",
+          "status": "error",
+          "url": "https://www.kellyservices.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a kellyocg.com sin buscador para Suiza"
+          "note": "301 a https://www.kellyocg.com/; no seguido."
         },
         "Interiman Group": {
           "status": "ok",
-          "url": "https://www.albedis.com/de/stellensuche/",
-          "offersReviewed": 8,
+          "url": "https://www.albedis.com/de/?referer=interiman",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Redirige a albedis.com; sin limpieza"
+          "note": "Interiman redirige a Albedis; solo ofertas de ventas/seguros en Zürich."
         },
         "Persona Service": {
           "status": "error",
-          "url": "https://www.persona.ch/de/stellensuche",
+          "url": "https://www.persona.ch/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "404"
+          "note": "404 en esa URL; no probé otra."
         },
         "Gi Group": {
-          "status": "error",
-          "url": "https://ch.gigroup.com/job-offers/",
+          "status": "ok",
+          "url": "https://ch.gigroup.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Home sin ofertas visibles"
+          "note": "La página no mostraba ofertas."
         }
       }
     },
@@ -1134,102 +1134,102 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Wintersaison&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 1,
-          "note": "Wintersaison p1-2, Saisonstelle, Zimmermädchen Davos, Küchenhilfe Saison, Abwasch GR, Housekeeping Zermatt, Küche St. Moritz, Hotel Engelberg/Grindelwald/Andermatt; lo reciente ya guardado; myjob.ch (suche-wintersaison/saison/zimmermädchen/küchenhilfe): Hotel Alpina Parpan anadido"
+          "offersReviewed": 5,
+          "offersAdded": 0,
+          "note": ""
         },
         "gastrojob.ch": {
-          "status": "ok",
-          "url": "https://www.gastrojob.ch/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Home sin listados (categorias a 0 ofertas, contenido dinamico)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "hotelcareer.ch": {
-          "status": "blocked",
-          "url": "https://www.hotelcareer.ch/jobs/stellenangebote",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Pagina de busqueda devuelve \"Challenge Validation\" (captcha); /jobs?q= sin ofertas"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "hoteljob.ch": {
-          "status": "ok",
-          "url": "https://www.hoteljob.ch/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Contenido dinamico: solo \"Loading\", sin ofertas visibles"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "linkedin.com/jobs": {
           "status": "ok",
-          "url": "https://ch.linkedin.com/jobs/wintersaison-stellen",
-          "offersReviewed": 60,
+          "url": "https://ch.linkedin.com/jobs/wintersaison-stellen-schweiz",
+          "offersReviewed": 9,
           "offersAdded": 0,
-          "note": "Resultados irrelevantes (inmobiliaria, Veolia...); nada valido"
+          "note": ""
         },
         "jobscout24.ch": {
-          "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/wintersaison/",
-          "offersReviewed": 20,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Resultados irrelevantes (Spital Emmental); nada valido. Tambien revisado myjob.ch: Parpan CdP anadido (fuente de la oferta)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         }
       },
       "companies": {
         "Weisse Arena Gruppe (Laax)": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Weisse%20Arena&sort-by=date",
-          "offersReviewed": 2,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "weissearena.com/de/karriere 404; en jobs.ch 2 puestos (Nachtportier, Reservation) de hace 3 semanas"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Davos Klosters Mountains": {
           "status": "error",
-          "url": "https://www.davos.ch/de/unternehmen/jobs",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "davos.ch/de/unternehmen/jobs 404; busqueda \"Davos Klosters Mountains\" en jobs.ch sin resultados"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Engadin St. Moritz Mountains": {
-          "status": "ok",
-          "url": "https://www.mountains.ch/fileadmin/user_upload/Bilddatenbank_HP/Stelleninserate/",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "mountains.ch/de/unternehmen/jobs 404; WebSearch: PDFs de ofertas (Marguns, Sternbar...) sin fecha; nada verificable"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Arosa Lenzerheide (Arosa Bergbahnen / Lenzerheide Bergbahnen)": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/en/vacancies/detail/5c6dff53-64c9-46b2-a458-9f84a1665e66",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Via WebSearch: ofertas de jul 2026 (>14 dias); Heineken Chauffeur Arosa ya guardada"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Zermatt Bergbahnen": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/en/vacancies/detail/de55fa9a-fbd8-40a3-a165-c63ede0bb9be",
+          "status": "error",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Via WebSearch: patrouilleur, mecanicos, ventas (no hosteleria o fecha antigua)"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Andermatt Swiss Alps": {
           "status": "error",
-          "url": "https://www.andermatt-swissalps.ch/de/jobs",
+          "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "404; en jobs.ch solo Technischer Leiter Sedrun (hace un mes); \"Hotel Andermatt\" sin resultados"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Jungfraubahnen": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Jungfraubahnen&sort-by=date",
-          "offersReviewed": 5,
+          "status": "error",
+          "url": "",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "jungfrau.ch/de-ch/karriere/ sin listado; en jobs.ch 5 puestos (ingenieria/rangier/shops), no hosteleria de temporada"
+          "note": "No revisada en esta ejecución (sesión limitada); pendiente de revisar manualmente o en la próxima ejecución."
         },
         "Coople": {
           "status": "ok",
-          "url": "https://www.coople.com/ch/jobs/de?q=Lager&location=Zürich",
-          "offersReviewed": 30,
-          "offersAdded": 1,
-          "note": "Anadido Hilfskoch Flims (Weisse Arena); Engelberg y Lenzerheide ya guardadas; Fiesch Kellner = ya guardada"
+          "url": "https://www.coople.com/ch/jobs/de?q=Zürich",
+          "offersReviewed": 2,
+          "offersAdded": 0,
+          "note": "Solo 2 turnos de Spüler sin fecha de publicación (fecha = turno); descartados."
         }
       }
     }
