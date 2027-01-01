@@ -1,56 +1,56 @@
 {
-  "updatedAt": "2026-12-30T06:07:54.572Z",
+  "updatedAt": "2027-01-01T06:11:05.164Z",
   "searches": {
     "frontend-react": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=frontend%20developer&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 1,
-          "note": "Búsquedas por términos representativos (frontend developer, react, typescript, web developer, qa engineer, test automation, software tester, junior developer, it support, helpdesk), pág. 1 de cada una; no se recorrieron todas las keywords ni páginas 2-5."
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Frontend%20Developer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 85,
+          "offersAdded": 2,
+          "note": "Keywords buscadas por separado en Zürich (Frontend Developer/Engineer, React, Frontend-Entwickler, Webentwickler Frontend, UI Developer, JavaScript, Angular, Vue.js, Web Developer; paginas 1-2, no hay 3) y Winterthur (Frontend Developer, React, Web Developer); remoto Schweiz sin resultados. Ya guardadas: Zühlke x2, Livit, Akros. Añadidas (como fullstack-ts): ZHAW, ITech Consult."
         },
         "linkedin.com/jobs": {
           "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": "0",
+          "url": "https://ch.linkedin.com/jobs/frontend-developer-stellen-z%C3%BCrich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 429 Too Many Requests (dos intentos); no se intentó saltar el bloqueo."
+          "note": "HTTP 429 en www.linkedin.com (redirige a ch.linkedin.com) y 429 tambien en la URL alternativa ch.linkedin.com y en busqueda remota (f_WT=2). No se intento saltar el bloqueo."
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 16,
+          "url": "https://swissdevjobs.ch/jobs/JavaScript/all",
+          "offersReviewed": 24,
           "offersAdded": 0,
-          "note": "Solo categoría Frontend Zürich; sin fechas en la web, por eso no se añadió ninguna."
+          "note": "Revisadas /jobs/all/Zurich, /jobs/all/Winterthur y /jobs/JavaScript/all. Ofertas en zona (IPT Frontend Engineer x2, Idea Creation, Rockstar Java/React) sin fecha en la pagina ni en la oferta: descartadas."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "url": "https://www.jobscout24.ch/de/jobs/?keywords=frontend+developer&location=Z%C3%BCrich",
+          "offersReviewed": 40,
           "offersAdded": 0,
-          "note": "Página 1: sin fechas ni resultados relevantes en zona."
+          "note": "Los resultados del buscador son irrelevantes (Adecco/Universal-Job, oficios) y no muestran fecha. Oferta bruederlinpartner Frontend Developer (Zürich) solo con 'posted last week' de un agregador: sin fecha fiable, descartada."
         },
         "wearedevelopers.com": {
-          "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "status": "ok",
+          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Switzerland",
           "offersReviewed": 24,
           "offersAdded": 0,
-          "note": "El filtro no se aplicó: devolvió ofertas de EE. UU. sin relación con Suiza."
+          "note": "Listado devuelve solo ofertas de EE. UU. (filtro de ubicacion ignorado); oferta Frontend React (Financial Platforms) devuelve 403. Sin ofertas validas."
         },
         "join.com": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 12,
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com/companies; revisadas páginas de Pareto Labs, Benetics, Optiml, Decentriq (sin listado visible o sin fechas/ofertas relevantes). Junior Frontend de Optiml no verificable."
+          "note": "Descubrimiento via WebSearch; empresas revisadas: Pareto Labs (3 ofertas AI, sin fecha), Decentriq (1 oferta, listado no legible, anuncios 410/viejos), Transcality (sin vacantes), Optiml (anuncio Junior Frontend 410 Gone)."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "ok",
-          "url": "https://jobs.lever.co/",
-          "offersReviewed": 10,
+          "url": "https://jobs.lever.co/DeepJudge/4a19b1e3-f6d9-4c74-aa24-84b9ae264b63",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Una WebSearch combinada (Ashby/Greenhouse/Lever); resultados con fecha antigua o sin fecha (DeepJudge, Jua, Endra en Zürich sin fecha verificable). No se buscó por plataforma individual (homerun, personio, recruitee, workable)."
+          "note": "Busquedas por plataforma con WebSearch. DeepJudge (Lever) 404, comparis (Personio) 404, jobgether/Lever sin fecha ni zona clara. Nada valido."
         }
       },
       "companies": {
@@ -59,63 +59,63 @@
           "url": "https://www.art-of-work.ch/bewerber/offene-stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 307 redirect sin seguir."
+          "note": "https://www.art-of-work.ch/bewerber/offene-stellen y /de/bewerber/offene-stellen responden HTTP 307 en WebFetch (curl da 200 pero contenido no legible); no se pudo leer la lista."
         },
         "Rockstar Recruiting AG": {
           "status": "ok",
-          "url": "https://rockstar.jobs",
-          "offersReviewed": 0,
+          "url": "https://rockstar.jobs/candidates",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "La página no muestra ofertas; en swissdevjobs aparecen 3 Java/Frontend banking sin fecha."
+          "note": "rockstar.jobs y /candidates sin listado de ofertas; en swissdevjobs salen Senior Java/React Zurich y Backend PostgreSQL Uster, sin fecha: descartadas."
         },
         "Experis (ManpowerGroup)": {
           "status": "error",
           "url": "https://jobscout24.ch/de/company/experis-ag/61186/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 404."
+          "note": "jobscout24.ch/de/company/experis-ag/61186/ -> 404; jobs.ch?term=Experis no devuelve ofertas de Experis. Via WebSearch solo un Senior Frontend Software Engineer (eFinancialCareers) sin fecha verificable."
         },
         "Digitec Galaxus AG": {
           "status": "error",
           "url": "https://www.galaxus.ch/en/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 503; en jobs.ch tiene ofertas Senior Android/Fullstack de hace 2-3 semanas (fuera de plazo)."
+          "note": "https://www.galaxus.ch/en/jobs -> 503 y https://www.galaxus.ch/de/jobs -> 404. Vía jobs.ch: (Senior) Fullstack Agent Platform y Android Engineer, ambas de hace 2-3 semanas (fuera de 14 dias)."
         },
         "Pareto Labs": {
           "status": "ok",
           "url": "https://join.com/companies/paretolabs",
           "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "AI Engineer + 2 prácticas IA, sin fecha."
+          "note": "3 ofertas (AI Engineer, 2 internships AI/Strategy) sin fecha y no frontend."
         },
         "Andeo AG": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?term=Andeo%20AG",
           "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "Ofertas de hace 4 semanas o más."
+          "note": "Linux System Engineer (hace 4 semanas) e IT Support 1st/2nd Level (hace 2 meses), Winterthur: fuera de 14 dias."
         },
         "ELCA Informatique SA": {
-          "status": "error",
+          "status": "blocked",
           "url": "https://careers.elca.ch",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Redirige a elca-careers.com, que enlaza a un portal Oracle no abierto; en jobs.ch solo ofertas antiguas."
+          "note": "careers.elca.ch -> elca-careers.com -> portal Oracle (iaaras.fa.ocs.oraclecloud.com) que no muestra listado sin JS. En jobs.ch solo Senior Web Developer PHP/Java Engineer de hace 4 trimestres."
         },
         "Prime21": {
-          "status": "not_found",
+          "status": "ok",
           "url": "https://www.jobup.ch/de/stellenangebote/?term=Prime21",
-          "offersReviewed": 0,
+          "offersReviewed": 1,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobup.ch."
+          "note": "jobup sin ofertas de Prime21; en jobs.ch 'Technical Lead Java / Team Lead' (Zürich, 'Letzte Woche') es backend/lead, no encaja."
         },
         "Impact Recruitment": {
           "status": "not_found",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "WebSearch sin resultados de la empresa."
+          "note": "Sin careersUrl; WebSearch 'Impact Recruitment Zürich IT jobs frontend' no encontro pagina de empleo ni ofertas de esa empresa."
         }
       }
     },
@@ -123,215 +123,215 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=frontend%20developer&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 5,
-          "note": "Búsquedas por términos representativos (frontend developer, react, typescript, web developer, qa engineer, test automation, software tester, junior developer, it support, helpdesk), pág. 1 de cada una; no se recorrieron todas las keywords ni páginas 2-5."
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Software%20Engineer&location=Z%C3%BCrich&sort-by=date",
+          "offersReviewed": 230,
+          "offersAdded": 10,
+          "note": "Keywords Full-Stack Developer, Fullstack Engineer, TypeScript Developer, Node.js Developer, Product Engineer, Software Engineer (p.1-3), Softwareentwickler (p.1-3), Software Developer, Applikationsentwickler, Webentwickler Fullstack (0 resultados) en Zürich; Software Engineer, Full-Stack Developer, Softwareentwickler, Fullstack Engineer en Winterthur; Full-Stack Developer y TypeScript remote. Fechas relativas convertidas con hoy=2027-01-01. Anadidas 10 (incluye ofertas jobs.ch nuevas y de Swiss Life/Merbag/Albedis/Evergreen/ITech/Rocken); duplicadas omitidas (ZHAW, Inspacion, Akros, LIVIT, Luware, Exxas)."
         },
         "linkedin.com/jobs": {
           "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": "0",
+          "url": "https://www.linkedin.com/jobs/search/?keywords=Full-Stack%20Developer&location=Z%C3%BCrich&f_TPR=r604800",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "HTTP 429 Too Many Requests (dos intentos); no se intentó saltar el bloqueo."
+          "note": "HTTP 429 Too Many Requests en la busqueda normal y tambien en la URL alternativa jobs-guest/seeMoreJobPostings. No se intenta saltar el bloqueo."
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 16,
+          "url": "https://swissdevjobs.ch/jobs/Fullstack/Zurich",
+          "offersReviewed": 61,
           "offersAdded": 0,
-          "note": "Solo categoría Frontend Zürich; sin fechas en la web, por eso no se añadió ninguna."
+          "note": "Revisados /jobs/all/Zurich, /jobs/Fullstack/Zurich y /jobs/Javascript/all. Se abrieron autoSense, Ergon, Rockstar, IPT, Cudos y ERNI: ninguna muestra fecha de publicacion, por regla descartadas todas (0 anadidas)."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
+          "url": "https://www.jobscout24.ch/de/jobs/full-stack-developer/zuerich/",
+          "offersReviewed": 80,
           "offersAdded": 0,
-          "note": "Página 1: sin fechas ni resultados relevantes en zona."
+          "note": "Las URL de busqueda (full-stack-developer, software-engineer, typescript-developer en Zürich; softwareentwickler en Winterthur) devuelven resultados no filtrados (Universal-Job, etc.) sin fechas ni ofertas de desarrollo relevantes; 0 anadidas."
         },
         "wearedevelopers.com": {
-          "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
+          "status": "ok",
+          "url": "https://wearedevelopers.com/en/jobs?search=full%20stack&location=Switzerland",
           "offersReviewed": 24,
           "offersAdded": 0,
-          "note": "El filtro no se aplicó: devolvió ofertas de EE. UU. sin relación con Suiza."
+          "note": "La busqueda devuelve solo ofertas de EE.UU.; la pagina /jobs/ls/switzerland/zurich/typescript dio 404. Ninguna oferta valida en zona."
         },
         "join.com": {
           "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 12,
+          "url": "https://join.com/companies/benetics",
+          "offersReviewed": 6,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com/companies; revisadas páginas de Pareto Labs, Benetics, Optiml, Decentriq (sin listado visible o sin fechas/ofertas relevantes). Junior Frontend de Optiml no verificable."
+          "note": "WebSearch site:join.com/companies full-stack Zürich. Empresas revisadas: benetics (4 ofertas no-dev, sin fechas), anevoch (sin ofertas abiertas), jurata (solo practica juridica). 21impactlabs solo freelance sin fecha verificable."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "ok",
-          "url": "https://jobs.lever.co/",
-          "offersReviewed": 10,
+          "url": "https://jobs.lever.co/DeepJudge",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Una WebSearch combinada (Ashby/Greenhouse/Lever); resultados con fecha antigua o sin fecha (DeepJudge, Jua, Endra en Zürich sin fecha verificable). No se buscó por plataforma individual (homerun, personio, recruitee, workable)."
+          "note": "WebSearch por ashbyhq, greenhouse, lever/personio/workable: el operador site: no devolvio paginas de esas plataformas; se abrieron DeepJudge (lever, 404) y perk.com (ashby, sin puestos en Zürich). Sin ofertas con fecha verificable."
         }
       },
       "companies": {
         "Liip": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Liip",
+          "url": "https://jobs.liip.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch; no se abrió su web propia."
+          "note": "liip.ch/en/jobs redirige a jobs.liip.ch: 'No matching jobs'."
         },
         "Unic": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Unic%20AG",
+          "url": "https://www.unic.com/de/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "Pagina indica que no hay puestos abiertos actualmente."
         },
         "Merkle Schweiz": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Merkle%20Schweiz",
+          "status": "error",
+          "url": "https://www.merkle.com/en/careers/jobs.html?country=ch",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "La pagina no carga resultados (contenido dinamico). WebSearch solo dio anuncios antiguos (2026 o antes) de Merkle/Dentsu; sin fecha reciente verificable."
         },
         "Zühlke": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zühlke&location=Schlieren&sort-by=date",
-          "offersReviewed": 15,
+          "status": "error",
+          "url": "https://careers.zuehlke.com/search/?q=&locationsearch=switzerland&searchResultView=LIST",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "4 ofertas añadidas; Test Manager (x3), DevOps, Platform Engineer no añadidas."
+          "note": "zuehlke.com/en/careers/jobs respondio 404; careers.zuehlke.com carga resultados dinamicamente (vacio). Las ofertas Zühlke en jobs.ch ya estan guardadas (Fullstack Angular, Junior Java)."
         },
         "AdNovum": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=AdNovum",
-          "offersReviewed": 0,
+          "url": "https://careers.adnovum.com/search/",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "8 puestos; en Suiza solo Software Engineer (Bern, fuera de zona) y CRM Solution Consultant (sin fecha). Ninguno valido."
         },
         "Netcetera": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Netcetera",
-          "offersReviewed": 2,
+          "url": "https://www.netcetera.com/careers/open-positions.html",
+          "offersReviewed": 18,
           "offersAdded": 0,
-          "note": "Solo Project/Business Analyst, no dev."
+          "note": "netcetera.com/careers/open-positions.html dio 404; la pagina de empleo muestra 18 puestos sin fechas; en Zürich solo ventas/analisis, los Senior SE estan en Skopje/Brno. Ninguno valido."
         },
         "Ergon Informatik": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ergon%20Informatik",
-          "offersReviewed": 0,
+          "url": "https://www.ergon.ch/en/us/jobs",
+          "offersReviewed": 7,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "ergon.ch/en/career/jobs dio 404. Oferta Senior Fullstack Software Engineer (Zürich) sin fecha de publicacion: descartada."
         },
         "Swisscom": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swisscom%20software&location=Z%C3%BCrich",
-          "offersReviewed": 2,
+          "status": "blocked",
+          "url": "https://www.swisscom.ch/en/about/career/jobs.html",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Ofertas de hace 2 meses."
+          "note": "swisscom.ch/.../jobs.html 404; company jobs.swisscom.ch no se pudo abrir por WebFetch. WebSearch: IT Consultant & Full Stack Software Engineer (Zürich) sin fecha fiable."
         },
         "SBB": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SBB%20software",
-          "offersReviewed": 1,
+          "status": "blocked",
+          "url": "https://company.sbb.ch/de/jobs-karriere/stellenangebote.html",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas IT."
+          "note": "HTTP 403 Forbidden. WebSearch: ofertas de Bern (fuera de zona) o con fecha antigua."
         },
         "On": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=On%20Running%20software%20engineer",
+          "url": "https://culture.on.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "Redirige a culture.on.com, que solo enlaza a jobs.on.com/careers (portal dinamico, no leido). Sin ofertas verificables."
         },
         "Beekeeper": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Beekeeper",
+          "url": "https://www.lumapps.com/company",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "beekeeper.io/careers redirige a lumapps.com (Beekeeper adquirida por LumApps); sin listado de puestos en Zürich."
         },
         "Scandit": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Scandit",
+          "status": "error",
+          "url": "https://www.scandit.com/company/careers/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "scandit.com/company/careers/ dio 404. WebSearch: solo roles de computer vision/producto con fechas de 2026 (mayo o antes), sin oferta full-stack reciente."
         },
         "Smallpdf": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Smallpdf",
+          "status": "error",
+          "url": "https://smallpdf.com/careers",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch; vía WebSearch Senior Frontend sin fecha."
+          "note": "La pagina cargo sin listado de ofertas (contenido dinamico truncado)."
         },
         "Yokoy": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Yokoy",
-          "offersReviewed": 0,
+          "url": "https://www.perk.com/careers/",
+          "offersReviewed": 12,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "yokoy.ai/careers redirige a perk.com/careers (Yokoy fusionada con Perk): 12 puestos de ingenieria, ninguno en Zürich."
         },
         "Sherpany": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Sherpany",
+          "url": "https://sherpany.breezy.hr",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "Pagina de Breezy: 'no open positions'."
         },
         "SMG Swiss Marketplace Group": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=SMG%20Swiss%20Marketplace%20Group",
-          "offersReviewed": 13,
+          "url": "https://swissmarketplace.group/career/engineering/",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin IT dev reciente (aprendizajes y marketing); Staff Frontend vía WebSearch sin fecha."
+          "note": "La pagina no lista puestos (solo talent community/SmartRecruiters). WebSearch: anuncios de 2025-2026 sin fecha reciente verificable."
         },
         "Ringier": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Ringier%20software",
-          "offersReviewed": 3,
-          "offersAdded": 0,
-          "note": "Sin IT."
-        },
-        "TX Group": {
-          "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=TX%20Group%20engineer",
+          "url": "https://www.jobs.ch/de/stellenangebote/detail/731e07e6-b2e4-455e-bd6c-5b2fec3bfcce",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "Sin pagina propia accesible; WebSearch: Senior DevOps/Backend/Frontend Engineer en jobs.ch con fechas de ago-2025 y ene-2026 (antiguas)."
+        },
+        "TX Group": {
+          "status": "not_found",
+          "url": "",
+          "offersReviewed": 0,
+          "offersAdded": 0,
+          "note": "WebSearch no encontro pagina de empleo propia de TX Group con ofertas en Zürich; solo TX Services (Belgrado)."
         },
         "Migros-Genossenschafts-Bund (IT)": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Migros%20software%20engineer&location=Z%C3%BCrich",
-          "offersReviewed": 1,
+          "url": "https://jobs.migros.ch/en/professions/it",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Solo Migros Bank (Wallisellen), sin fecha reciente verificada."
+          "note": "WebSearch: portal jobs.migros.ch con 46 puestos IT; no se pudo leer con fechas recientes verificables (anuncios de 2025)."
         },
         "Zurich Insurance": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Zurich%20Insurance%20software%20engineer",
+          "url": "https://careers.zurich.com/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "WebSearch: Lead .NET SE, Senior SE Individual Life, etc. sin fecha reciente verificable."
         },
         "Swiss Re": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=Swiss%20Re%20software%20engineer",
+          "url": "https://www.swissre.com/careers/it-careers.html",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "WebSearch: roles en Zürich (Senior AI Engineer, Python Engineer) sin fecha verificable."
         },
         "UBS": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=UBS%20software%20engineer&location=Z%C3%BCrich",
+          "url": "https://www.ubs.com/global/en/careers/technology-careers.html",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "Sin ofertas en jobs.ch."
+          "note": "WebSearch: UBS full-stack Zürich (Investing Software Engineer, etc.) en agregadores sin fecha verificable."
         },
         "Benetics AI": {
           "status": "ok",
           "url": "https://join.com/companies/benetics",
           "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Solo ventas/marketing/operaciones."
+          "note": "4 ofertas visibles (Account Executive, Growth Marketer, Head of Global Operations, Head of Sales), ninguna de desarrollo."
         }
       }
     },
@@ -339,52 +339,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=frontend%20developer&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 1,
-          "note": "Búsquedas por términos representativos (frontend developer, react, typescript, web developer, qa engineer, test automation, software tester, junior developer, it support, helpdesk), pág. 1 de cada una; no se recorrieron todas las keywords ni páginas 2-5."
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=QA%20Engineer&location=Zürich&sort-by=date",
+          "offersReviewed": 140,
+          "offersAdded": 2,
+          "note": "Keywords QA Engineer, Test Automation Engineer, Software Tester, Testautomatisierung, Test Engineer, Quality Assurance Engineer, Cypress Playwright (0 resultados) en Zürich (p.1 de cada; QA Engineer tambien Winterthur y remote). Fechas relativas convertidas con hoy=2027-01-01; 'Vor 2 Wochen' o mas antiguo descartado (p.ej. Swisscard Senior Test Engineer publicado 2026-12-16)."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": "0",
-          "offersAdded": 0,
-          "note": "HTTP 429 Too Many Requests (dos intentos); no se intentó saltar el bloqueo."
+          "status": "ok",
+          "url": "https://ch.linkedin.com/jobs/qa-engineer-stellen-z%C3%BCrich",
+          "offersReviewed": 60,
+          "offersAdded": 5,
+          "note": "www.linkedin.com/jobs/search redirige (301) a la version publica ch.linkedin.com; se uso solo esa. Solo keyword 'QA Engineer' (60 resultados); sin otras keywords por limite del listado publico. 'Vor 2 Wochen' descartado por fecha imprecisa."
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 16,
+          "url": "https://swissdevjobs.ch/jobs/QA/Zurich",
+          "offersReviewed": 4,
           "offersAdded": 0,
-          "note": "Solo categoría Frontend Zürich; sin fechas en la web, por eso no se añadió ninguna."
+          "note": "Solo PEAX AG Senior Test Automation Engineer (Luzern, fuera de zona, sin fecha), Vertec y copebit no son QA. Sin fechas: descartadas."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
-          "offersReviewed": 20,
-          "offersAdded": 0,
-          "note": "Página 1: sin fechas ni resultados relevantes en zona."
+          "url": "https://www.jobscout24.ch/en/job/a3d90f15-21ca-4b24-935d-ea2532e39f71/",
+          "offersReviewed": 45,
+          "offersAdded": 2,
+          "note": "La busqueda por URL ignora el termino (devuelve anuncios de Universal-Job/Rocken sin fecha); las ofertas se abrieron desde resultados de WebSearch con fecha 'Posted N days ago' (aceptadas las de 3 dias; 'Posted 2/3 weeks ago' descartadas)."
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
-          "offersReviewed": 24,
+          "url": "https://www.wearedevelopers.com/en/jobs/search?query=QA&location=Zurich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro no se aplicó: devolvió ofertas de EE. UU. sin relación con Suiza."
+          "note": "https://www.wearedevelopers.com/en/jobs/search?query=QA&location=Zurich -> HTTP 410; alternativa https://www.wearedevelopers.com/en/jobs/ext/6726477/test-automation-engineer-80-100 -> 404."
         },
         "join.com": {
           "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 12,
+          "url": "https://join.com/companies/omnilexai/15817709-test-automation-ci-cd-and-platform-infrastructure-engineer",
+          "offersReviewed": 3,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com/companies; revisadas páginas de Pareto Labs, Benetics, Optiml, Decentriq (sin listado visible o sin fechas/ofertas relevantes). Junior Frontend de Optiml no verificable."
+          "note": "WebSearch site:join.com QA/Test Automation Zürich. Empresas: omnilexai (oferta 410 Gone), q-perior/Wavestone (proyecto cliente en Berna, start 08/2026, sin fecha fiable). Nada anadido."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "ok",
-          "url": "https://jobs.lever.co/",
-          "offersReviewed": 10,
+          "url": "https://jobs.lever.co/anybotics/a6446503-fa82-4f2b-b020-ccb737cb40c6",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Una WebSearch combinada (Ashby/Greenhouse/Lever); resultados con fecha antigua o sin fecha (DeepJudge, Jua, Endra en Zürich sin fecha verificable). No se buscó por plataforma individual (homerun, personio, recruitee, workable)."
+          "note": "WebSearch lever/ashby/greenhouse/recruitee/workable Zurich QA. AnyBotics SDET (lever) 404, grape QA Engineer (lever) 404, imnoo recruitee 404, Crypto Finance workable senior 5+ anos sin fecha, TWINT Test Automation Engineer (careers.twint.ch) sin fecha -> descartadas. No se probaron homerun/personio."
         }
       },
       "companies": {}
@@ -393,52 +393,52 @@
       "sources": {
         "jobs.ch": {
           "status": "ok",
-          "url": "https://www.jobs.ch/de/stellenangebote/?term=frontend%20developer&location=Z%C3%BCrich&sort-by=date",
-          "offersReviewed": 60,
-          "offersAdded": 5,
-          "note": "Búsquedas por términos representativos (frontend developer, react, typescript, web developer, qa engineer, test automation, software tester, junior developer, it support, helpdesk), pág. 1 de cada una; no se recorrieron todas las keywords ni páginas 2-5."
+          "url": "https://www.jobs.ch/de/stellenangebote/?term=Junior%20Software%20Engineer&location=Zürich&sort-by=date",
+          "offersReviewed": 330,
+          "offersAdded": 4,
+          "note": "Keywords: Junior Developer, Junior Software Engineer, Junior Frontend, Junior Webentwickler (0), Graduate Software Engineer, Trainee Software, Praktikum Softwareentwicklung (0), Developer Intern, IT Support (p.1-3 Zürich + Winterthur), 1st Level Support, Helpdesk. 'Vor 2 Wochen' y mas antiguo descartado (fecha detalle = 2026-12-16 o anterior, fuera de 14 dias)."
         },
         "linkedin.com/jobs": {
-          "status": "blocked",
-          "url": "https://www.linkedin.com/jobs/search/",
-          "offersReviewed": "0",
-          "offersAdded": 0,
-          "note": "HTTP 429 Too Many Requests (dos intentos); no se intentó saltar el bloqueo."
+          "status": "ok",
+          "url": "https://ch.linkedin.com/jobs/junior-software-engineer-stellen-z%C3%BCrich",
+          "offersReviewed": 240,
+          "offersAdded": 27,
+          "note": "Version publica ch.linkedin.com: junior-software-engineer, it-support, praktikum-software (60 resultados cada una). 'junior-developer', 'helpdesk', 'software-engineer-intern', 'graduate-software-engineer' y '1st-level-support' devolvieron 429 (no se insistio ni se eludio). Fechas 'Vor 1 Woche' = postedAt estimado (hoy-7, sin fecha exacta) y solo en practicas ELCA/Embotech; 'Vor 2 Wochen' descartado."
         },
         "swissdevjobs.ch": {
           "status": "ok",
-          "url": "https://swissdevjobs.ch/jobs/Frontend/Zurich",
-          "offersReviewed": 16,
+          "url": "https://swissdevjobs.ch/jobs/Junior/all",
+          "offersReviewed": 26,
           "offersAdded": 0,
-          "note": "Solo categoría Frontend Zürich; sin fechas en la web, por eso no se añadió ninguna."
+          "note": "Sin fechas en el listado (ipt Graduate Engineer, Trainee AI Engineer ITOL y otras): descartadas segun regla."
         },
         "jobscout24.ch": {
           "status": "ok",
-          "url": "https://www.jobscout24.ch/de/jobs/frontend-developer/zuerich/",
+          "url": "https://www.jobscout24.ch/de/jobs/it-support/zuerich/",
           "offersReviewed": 20,
           "offersAdded": 0,
-          "note": "Página 1: sin fechas ni resultados relevantes en zona."
+          "note": "La busqueda por URL ignora el termino y no muestra fechas; sin ofertas nuevas anadibles (ya guardadas las de bruederlinpartner)."
         },
         "wearedevelopers.com": {
           "status": "error",
-          "url": "https://www.wearedevelopers.com/en/jobs?search=frontend&location=Zurich",
-          "offersReviewed": 24,
+          "url": "https://www.wearedevelopers.com/en/jobs/search?query=QA&location=Zurich",
+          "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "El filtro no se aplicó: devolvió ofertas de EE. UU. sin relación con Suiza."
+          "note": "Busqueda -> HTTP 410 y oferta ext/6726477 -> 404. Solo aparecen 'Junior Frontend Engineer' (Optiml, ext/5330923 y 5329497) en WebSearch, sin fecha verificable: no anadidas."
         },
         "join.com": {
           "status": "ok",
-          "url": "https://join.com/companies/paretolabs",
-          "offersReviewed": 12,
+          "url": "https://join.com/companies/omnilexai",
+          "offersReviewed": 2,
           "offersAdded": 0,
-          "note": "WebSearch site:join.com/companies; revisadas páginas de Pareto Labs, Benetics, Optiml, Decentriq (sin listado visible o sin fechas/ofertas relevantes). Junior Frontend de Optiml no verificable."
+          "note": "WebSearch site:join.com Junior Software Developer Zürich no devolvio paginas de join.com utiles; sin ofertas anadidas."
         },
         "Startup-Plattformen (homerun.co, greenhouse.io, lever.co, ashbyhq.com, personio, recruitee, workable)": {
           "status": "ok",
-          "url": "https://jobs.lever.co/",
-          "offersReviewed": 10,
+          "url": "https://jobs.lever.co/rivr",
+          "offersReviewed": 8,
           "offersAdded": 0,
-          "note": "Una WebSearch combinada (Ashby/Greenhouse/Lever); resultados con fecha antigua o sin fecha (DeepJudge, Jua, Endra en Zürich sin fecha verificable). No se buscó por plataforma individual (homerun, personio, recruitee, workable)."
+          "note": "WebSearch lever/ashby/greenhouse/workable Zurich junior/new grad: Netlight Software Engineering Consultant (lever, sin fecha), Unit8 Young Graduate (workable, oct-2026), Sonar Graduate SE (Ginebra, fuera de zona), RIVR Mechanical Junior (no software). Nada anadido."
         }
       },
       "companies": {}
