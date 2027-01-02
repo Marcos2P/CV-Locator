@@ -1,63 +1,63 @@
 {
-  "updatedAt": "2027-01-01T07:22:24.745Z",
+  "updatedAt": "2027-01-02T07:13:47.334Z",
   "searches": {
     "hotel": {
       "sources": {
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 3,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 134,
+          "offersAdded": 7,
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "gastrojob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Resultados cargados por JavaScript; búsqueda directa devuelve 404; no se pudo leer."
         },
         "hotelcareer.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.hotelcareer.ch/jobs?q=Housekeeping",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "La página carga los resultados por JavaScript (HTML sin ofertas); no se pudo leer."
         },
         "hoteljob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://hoteljob.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Redirige a hotelcareer.ch y necesita JavaScript; no se pudo leer."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "myjob.ch": {
-          "status": "error",
-          "url": "",
-          "offersReviewed": 0,
-          "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "status": "ok",
+          "url": "https://www.myjob.ch/job/suche-<keyword>",
+          "offersReviewed": 60,
+          "offersAdded": 1,
+          "note": "Todas las keywords, solo primera página de resultados; casi todas las ofertas en zona ya estaban guardadas."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -66,189 +66,189 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Baur au Lac": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "The Dolder Grand": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "The Living Circle (Storchen, Widder, Alex Lake Zürich)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Park Hyatt Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Zürich Marriott Hotel": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Hilton Zurich Airport": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Radisson Blu Hotel Zurich Airport": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Mövenpick Hotel Zürich-Regensdorf": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Swissôtel Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Sheraton Zürich Hotel": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Atlantis by Giardino": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "25hours Hotels Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Motel One Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Accor Schweiz (Novotel, ibis, Pullman)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Sorell Hotels (ZFV)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "B2 Boutique Hotel + Spa": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Park Hotel Winterthur": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Radisson Hotel Zurich Airport (The Circle)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -257,58 +257,58 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 5,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 430,
+          "offersAdded": 4,
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "gastrojob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Resultados cargados por JavaScript; búsqueda directa devuelve 404; no se pudo leer."
         },
         "hotelcareer.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.hotelcareer.ch/jobs?q=Housekeeping",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "La página carga los resultados por JavaScript (HTML sin ofertas); no se pudo leer."
         },
         "hoteljob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://hoteljob.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Redirige a hotelcareer.ch y necesita JavaScript; no se pudo leer."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "myjob.ch": {
-          "status": "error",
-          "url": "",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.myjob.ch/job/suche-<keyword>",
+          "offersReviewed": 60,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Todas las keywords, solo primera página de resultados; casi todas las ofertas en zona ya estaban guardadas."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -317,203 +317,203 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coop": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "SV Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Compass Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "ZFV-Unternehmungen": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Express Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Eurest (Compass Group)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gate Gourmet": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "SSP Schweiz (Flughafen Zürich / Bahnhöfe)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Candrian Catering (Zürich HB)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Confiserie Sprüngli": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Hiltl": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Bindella": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Tibits": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Mövenpick Restaurants": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Universitätsspital Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Stadtspital Zürich": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kantonsspital Winterthur": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "The Thai Take Away & Catering": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Baur au Lac": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "The Dolder Grand": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -522,44 +522,44 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
+          "offersReviewed": 31,
           "offersAdded": 0,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "myjob.ch": {
-          "status": "error",
-          "url": "",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.myjob.ch/job/suche-<keyword>",
+          "offersReviewed": 60,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Todas las keywords, solo primera página de resultados; casi todas las ofertas en zona ya estaban guardadas."
         },
         "ch.indeed.com": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://ch.indeed.com/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -568,168 +568,168 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Jost Transport AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kummer Transporte": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Brägger & Thomann AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Bischof Umzüge und Transporte AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kaufmann Umzüge GmbH": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Swiss Transporte GmbH": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "ALUSHI AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Weiss Reinigung und Umzug GmbH": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Bellini Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Universal-Job AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Workmanagement AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "New Work Human Resources": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Benoha Umzug GmbH (Stäfa)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Joker Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Express Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -738,44 +738,44 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 0,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 199,
+          "offersAdded": 1,
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "myjob.ch": {
-          "status": "error",
-          "url": "",
-          "offersReviewed": 0,
+          "status": "ok",
+          "url": "https://www.myjob.ch/job/suche-<keyword>",
+          "offersReviewed": 60,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Todas las keywords, solo primera página de resultados; casi todas las ofertas en zona ya estaban guardadas."
         },
         "ch.indeed.com": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://ch.indeed.com/jobs",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -784,126 +784,126 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Emil Frey": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Euromaster Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Pneu Egger": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Sixt Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Europcar Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Hertz Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Avis Budget Schweiz": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Mobility Genossenschaft": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Express Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -912,30 +912,30 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 2,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 257,
+          "offersAdded": 5,
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -944,63 +944,63 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -1009,30 +1009,30 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 2,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 116,
+          "offersAdded": 0,
+          "note": "Todas las keywords por separado, Zürich/Winterthur y localidades de la zona (temporada: estaciones y regiones), págs 1-2, extracción automática del JSON de jobs.ch; filtradas por título/fecha/zona."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         },
         "join.com": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): sin buscador público y requiere WebSearch por empresa."
         }
       },
       "companies": {
@@ -1041,91 +1041,91 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "ISS Facility Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gate Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Swissport": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Express Personal AG": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Adecco": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Manpower": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Randstad": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Kelly Services": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Interiman Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Persona Service": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Gi Group": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     },
@@ -1134,44 +1134,44 @@
         "jobs.ch": {
           "status": "ok",
           "url": "https://www.jobs.ch/de/stellenangebote/?sort-by=date",
-          "offersReviewed": 332,
-          "offersAdded": 0,
-          "note": "Todas las keywords, Zürich y Winterthur, págs 1-3 (extracción automática del JSON de jobs.ch); filtradas por título. No se buscaron las localidades menores."
+          "offersReviewed": 32,
+          "offersAdded": 1,
+          "note": "Todas las keywords en regiones y estaciones de montaña, págs 1-2 (extracción automática)."
         },
         "gastrojob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.gastrojob.ch/stellen",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Resultados cargados por JavaScript; búsqueda directa devuelve 404; no se pudo leer."
         },
         "hotelcareer.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.hotelcareer.ch/jobs?q=Housekeeping",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "La página carga los resultados por JavaScript (HTML sin ofertas); no se pudo leer."
         },
         "hoteljob.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://hoteljob.ch/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Redirige a hotelcareer.ch y necesita JavaScript; no se pudo leer."
         },
         "linkedin.com/jobs": {
-          "status": "error",
-          "url": "",
+          "status": "blocked",
+          "url": "https://www.linkedin.com/jobs/search/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "HTTP 400 con peticiones automáticas; no se intentó saltar el bloqueo."
         },
         "jobscout24.ch": {
           "status": "error",
-          "url": "",
+          "url": "https://www.jobscout24.ch/de/jobs/",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos): solo se cubrió jobs.ch. Pendiente de revisar."
+          "note": "Las URLs de búsqueda redirigen a la lista general (75.772 ofertas) sin filtrar; comparte inventario con jobs.ch, cubierto allí."
         }
       },
       "companies": {
@@ -1180,56 +1180,56 @@
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Davos Klosters Mountains": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Engadin St. Moritz Mountains": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Arosa Lenzerheide (Arosa Bergbahnen / Lenzerheide Bergbahnen)": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Zermatt Bergbahnen": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Andermatt Swiss Alps": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Jungfraubahnen": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         },
         "Coople": {
           "status": "error",
           "url": "",
           "offersReviewed": 0,
           "offersAdded": 0,
-          "note": "NO revisada en esta ejecución (límite de tiempo/recursos). Pendiente de revisar."
+          "note": "NO revisada en esta ejecución (límite de tiempo): solo se cubrieron portales; pendiente de revisar su web de empleo."
         }
       }
     }
